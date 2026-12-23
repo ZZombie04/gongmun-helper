@@ -56,7 +56,7 @@ function MutexExists([string]$Name) {
   catch { return $false }
 }
 function HiddenHost {
-  $ours = if ($env:GMH_MUTEX) { $env:GMH_MUTEX } else { "Local\GongmunHelperTray-" + [Security.Principal.WindowsIdentity]::GetCurrent().User.Value }
+  $ours = if ($env:GMH_MUTEX) { $env:GMH_MUTEX } elseif ($SANDBOX) { "Local\GongmunHelperTest-" + $TASK } else { "Local\GongmunHelperTray-" + [Security.Principal.WindowsIdentity]::GetCurrent().User.Value }
   if (MutexExists $ours) { return "ours" }
   $legacy = if ($env:GMH_LEGACY_MUTEX) { $env:GMH_LEGACY_MUTEX } elseif ($SANDBOX) { "" } else { "Global\GongmunHelperTray" }
   if ($legacy -and (MutexExists $legacy)) {
@@ -95,7 +95,7 @@ function StopElevated {
 # 지운 창 수를 돌려준다. 어떤 오류도 제거를 막지 않는다(전부 try/catch).
 $GMH_WIPE_JS = "try{var g=window.__GMH__;if(g){if(g._ui)g._ui.boot=function(){};if(g.wipe)g.wipe();else if(g.teardown)g.teardown();}}catch(e){}" +
   "try{window.__RCVR__&&window.__RCVR__.teardown&&window.__RCVR__.teardown();}catch(e){}" +
-  "try{window.localStorage.removeItem('GMH_SETTINGS_V1');window.localStorage.removeItem('GMH_SETTINGS_V1_probe');}catch(e){}" +
+  "try{window.localStorage.removeItem('GMH_SETTINGS_V1');window.localStorage.removeItem('GMH_SETTINGS_V1_probe');window.localStorage.removeItem('GMH_RCVR_V1');}catch(e){}" +
   "try{document.cookie='GMH_SETTINGS_V1=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}catch(e){}" +
   "try{var h=document.documentElement;h.removeAttribute('data-gmh-installed');h.removeAttribute('data-gmh-build');h.removeAttribute('data-gmh-install');h.removeAttribute('data-rcver-installed');}catch(e){}" +
   "try{window.__GMH_INSTALLED__=false;window.__RCVR_INSTALLED__=false;}catch(e){}"
@@ -180,7 +180,8 @@ while ((Get-Date) -lt $until -and @(HostProcesses).Count -gt 0) { Start-Sleep -M
 $up = @(HostProcesses).Count
 if ($up -gt 0) { Line ("        [주의] 끝나지 않은 프로세스 " + $up + "개가 있습니다.") "Yellow" }
 # 열려 있는 K-에듀파인 창에서 도우미와 저장된 설정(프리셋·패널 위치)을 지운다(설치하기 전으로 되돌리기)
-$pageWiped = ClearPageData
+# (시험 설치는 사용자가 쓰는 창을 건드리지 않는다)
+$pageWiped = $(if ($SANDBOX) { 0 } else { ClearPageData })
 if ($pageWiped -gt 0) { Line ("        열려 있는 K-에듀파인 창 " + $pageWiped + "개의 저장된 설정을 지웠습니다.") "DarkGray" }
 $hidden = HiddenHost
 if ($hidden) {

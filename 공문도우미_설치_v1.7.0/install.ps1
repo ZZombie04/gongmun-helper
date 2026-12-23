@@ -8,7 +8,10 @@
 #    ('관리자 권한으로 실행' 에 관리자 계정 암호를 넣으면 그 계정에 설치되어 이 사람의 기안 창에 붙지 않는다.)
 #    관리자 권한 · 다른 계정으로 남아 있는 예전 도우미는 Windows 확인 창을 거쳐 끈다.
 #  · 창 숨김 VBS 를 쓰지 않는다. 인증서를 만들거나 신뢰 저장소에 넣지 않는다.
-param([string]$Source = "", [switch]$Silent, [switch]$Check)   # -Check: 설치하지 않고 이 PC 에서 설치할 수 있는지만 본다
+# -Check: 설치하지 않고 이 PC 에서 설치할 수 있는지만 본다
+# -Auto : 도우미가 쉬는 때에 저절로 부르는 설치. 묻지 않고, 관리자 확인 창을 띄우지 않고, 실패하면 예전 판으로 되돌려 띄운다
+param([string]$Source = "", [switch]$Silent, [switch]$Check, [switch]$Auto)
+if ($Auto) { $Silent = [switch]$true }
 
 $ErrorActionPreference = "Stop"
 try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch {}
@@ -30,9 +33,25 @@ if (-not $commonOk) {
   try { . ([scriptblock]::Create([System.IO.File]::ReadAllText($commonPath, [System.Text.Encoding]::UTF8))); $commonOk = $true } catch {}
 }
 
-$VER = "1.4.3"
+$VER = "1.7.0"
 function Line($t, $c = "Gray") { Write-Host $t -ForegroundColor $c }
+$script:Backup = ""
+# 저절로 설치하다 실패했다: 넣어 둔 예전 판을 다시 깔고 띄운다(자동 시작 등록은 그대로다)
+function Restore-Old([int]$code) {
+  if (-not $Auto -or -not $commonOk) { return }
+  try {
+    if ($script:Backup) {
+      [void](Gmh-StopRunning)
+      [void](Gmh-RemoveProgramFiles)
+      $n = Gmh-CopyTree $script:Backup $GMH_DEST
+      Gmh-Log ("저절로 설치 실패(" + $code + ") — 예전 판으로 되돌림: 파일 " + $n + "개")
+      if ($n -gt 0 -and (Test-Path -LiteralPath (Join-Path $GMH_DEST "tools\host.ps1"))) { Remove-Item -LiteralPath $script:Backup -Recurse -Force -ErrorAction SilentlyContinue }
+    } else { Gmh-Log ("저절로 설치 실패(" + $code + ") — 바꾼 것 없음") }
+    if (-not $env:GMH_NOSTART) { [void](Gmh-StartNow) }
+  } catch { try { Gmh-Log ("되돌리기 실패: " + $_.Exception.Message) } catch {} }
+}
 function Done([int]$code) {
+  if ($code -ne 0) { Restore-Old $code }
   if (-not $Silent -and -not $Check) { Write-Host ""; Read-Host "  엔터를 누르면 닫힙니다" | Out-Null }
   exit $code
 }
@@ -98,13 +117,17 @@ try {
 # 1) 실행 중인 공문 도우미 종료
 Line "  [1/5] 실행 중인 공문 도우미를 종료합니다..."
 if ($who.Elevated) { Line "        (관리자 권한으로 실행됐습니다. 설치는 그대로 하고, 도우미는 일반 권한으로 띄웁니다.)" "DarkGray" }
+# 저절로 설치: 부른 도우미가 스스로 끝나기를 기다린다. 예약 작업을 '끝내기' 하면 그 작업이 띄운 이 설치까지 함께 꺼지므로 하지 않는다
+$GMH_KEEP_TASK = [bool]$Auto
+try { $me = [System.Diagnostics.Process]::GetCurrentProcess(); if ([string]$me.PriorityClass -eq "BelowNormal") { $me.PriorityClass = "Normal" } } catch {}   # 예약 작업에서 이어받은 낮은 우선순위
+if ($Auto) { $w = [DateTime]::Now.AddSeconds(20); while (@(Gmh-HostProcesses).Count -gt 0 -and [DateTime]::Now -lt $w) { Start-Sleep -Milliseconds 300 } }
 $stillUp = Gmh-StopRunning
 if ($stillUp -gt 0) { Line "        [주의] 끝나지 않은 프로세스가 있습니다. 파일을 바꾸지 못할 수 있습니다." "Yellow" }
 # 관리자 권한 · 다른 계정으로 떠 있어 여기서는 보이지 않는 도우미(v1.4.1 까지 '실행 중인데 탭이 안 뜬다' 의 원인).
 # 그대로 두면 트레이 아이콘이 두 개가 되고, 같은 기안 창을 두고 새 도우미와 엇갈릴 수 있다.
 $hidden = Gmh-HiddenHost
 $hiddenStop = ""
-if ($hidden) {
+if ($hidden -and -not $Auto) {
   Line "        관리자 권한으로 떠 있는 예전 공문 도우미가 있어 끕니다." "Yellow"
   Line "        Windows 확인 창이 뜨면 [예] 를 누르세요(관리자 암호를 모르면 [아니요] — 설치는 계속됩니다)." "Yellow"
   $hiddenStop = Gmh-StopElevated
@@ -120,13 +143,28 @@ try {
   Gmh-Log ("설치 시작 v" + $VER + " · 원본 " + $root + " · 계정 " + $who.User + $(if ($who.Elevated) { " · 관리자 권한" } else { "" }) +
            $(if ($hiddenStop) { " · 숨은 도우미 끄기 " + $hiddenStop + $(if ($hidden) { "(남음)" } else { "" }) } else { "" }))
   # 예전 판의 프로그램 파일을 지운다(설정·기록은 그대로). 여러 판이 섞여 오동작하는 것을 막는다.
+  if ($Auto -and (Test-Path -LiteralPath (Join-Path $GMH_DEST "tools\host.ps1"))) {
+    $script:Backup = Join-Path $env:TEMP ("GongmunHelper-backup-" + [guid]::NewGuid().ToString("N").Substring(0, 8))
+    [void](Gmh-CopyTree $GMH_DEST $script:Backup)
+  }
+  $keepId = ""
+  try { $keepId = ([System.IO.File]::ReadAllText((Join-Path $GMH_DEST "install-id.txt"))).Trim() } catch {}
   $leftOld = @(Gmh-RemoveProgramFiles)
   $count = Gmh-CopyTree $Source $GMH_DEST
+  # v1.4.3 까지의 자동 로그인 기록에는 비밀번호 글자 수 · 인증서 이름이 적혔다 — 그런 기록이면 지운다(이 판은 적지 않는다)
+  try {
+    $al = Join-Path $GMH_DEST "autologin.log"
+    if ((Test-Path -LiteralPath $al) -and [System.IO.File]::ReadAllText($al, [System.Text.Encoding]::UTF8) -match '비밀번호 \d+자|인증서 선택: 선택됨') { Remove-Item -LiteralPath $al -Force }
+  } catch {}
   # v1.1 이 따로 붙이던 서식 모듈 — 이제 본체의 [작성] 탭에 들어 있다
   Remove-Item -LiteralPath (Join-Path $GMH_DEST "dist\gmh-tpl.js") -Force -ErrorAction SilentlyContinue
-  # 설치 번호: 설치(다시 설치·업데이트 포함)마다 새로 쓴다. 호스트가 주입할 때 화면에 알려 주고,
-  # 화면은 이 창에 저장된 설정이 다른 번호면 지우고 새로 시작한다 → 다시 설치·업데이트가 늘 깨끗하다.
-  try { [System.IO.File]::WriteAllText((Join-Path $GMH_DEST "install-id.txt"), ([guid]::NewGuid().ToString("N")), (New-Object System.Text.UTF8Encoding($false))) } catch {}
+  # 설치 번호: 호스트가 주입할 때 화면에 알려 주고, 화면은 이 창에 저장된 설정(결재·수신 프리셋 등)의 번호가 다르면
+  # 지우고 새로 시작한다. 위에 덮어 설치(업데이트)하면 번호를 이어 써서 프리셋이 남고, 제거한 뒤 설치하면
+  # 번호가 새로 생겨 처음 상태로 시작한다.
+  $newId = $(if ($keepId -match '^[0-9a-f]{32}$') { $keepId } else { [guid]::NewGuid().ToString("N") })
+  try { [System.IO.File]::WriteAllText((Join-Path $GMH_DEST "install-id.txt"), $newId, (New-Object System.Text.UTF8Encoding($false))) } catch {}
+  # 시험 설치 표시: 예약 작업으로 뜨는 호스트는 환경 변수를 못 받으므로 파일로 알린다 → 사용자가 쓰는 창에 붙지 않는다
+  if ($GMH_SANDBOX) { [System.IO.File]::WriteAllText((Join-Path $GMH_DEST "sandbox.txt"), (Gmh-MutexName)) }
 } catch {
   Line ("  [오류] 파일 설치 실패: " + $_.Exception.Message) "Red"
   Line "         · 트레이의 공문 도우미를 [종료] 하고, 기안 창과 브라우저를 닫은 뒤 다시 실행해 보세요." "Yellow"
@@ -161,11 +199,12 @@ $oldRoot = Gmh-HasRootCert
 # 3) 점검: 이 PC 에서 실제로 뜨는지 한 번 띄워 본다(창·트레이는 만들지 않는다)
 Line "  [3/5] 이 PC 에서 동작하는지 점검합니다(10초쯤 걸릴 수 있습니다)..."
 $firstHow = if (Gmh-PolicyLocked) { "command" } else { "file" }
-$test = Gmh-SelfTest $firstHow
+$wait = $(if ($Auto) { 180 } else { 60 })          # 저절로 설치할 때는 자리를 비운 때라 넉넉히 기다린다
+$test = Gmh-SelfTest $firstHow $wait
 if (-not $test.ok -and -not $test.version) {
   # 아예 뜨지 못했다 — 다른 방식으로 한 번 더
   $otherHow = if ($firstHow -eq "file") { "command" } else { "file" }
-  $test2 = Gmh-SelfTest $otherHow
+  $test2 = Gmh-SelfTest $otherHow $wait
   if ($test2.ok -or $test2.version) { $test = $test2 }
 }
 Gmh-Log ("점검: ok=" + $test.ok + " how=" + $test.how + " engine=" + $test.engine + " error=" + $test.error)
@@ -227,7 +266,7 @@ if ($env:GMH_NOSTART) {
     $started = Gmh-StartNow -SkipTask
     $tray = Gmh-WaitTray 40 $logPos
   }
-  if ($tray -eq "busy") {
+  if ($tray -eq "busy" -and -not $Auto) {
     # 보이지 않는 도우미가 이 계정의 이름을 잡고 있어 새 도우미가 그냥 끝났다 — 끄고 한 번 더 띄운다
     Line "        관리자 권한으로 떠 있는 공문 도우미가 새 도우미를 막고 있어 끕니다." "Yellow"
     Line "        Windows 확인 창이 뜨면 [예] 를 누르세요." "Yellow"
@@ -247,6 +286,12 @@ Gmh-Log ("설치 끝: 자동시작=" + $how + " 실행방식=" + $test.how + " �
   Line "         설치.bat 을 한 번 더 실행해 보고, 같으면 이 화면을 찍어 제작자에게 보내 주세요." "Yellow"
   try { Gmh-Log ("예상 못 한 오류: " + $_.Exception.Message) } catch {}
   Done 3
+}
+
+if ($script:Backup) {
+  # 새 판이 정말 떴을 때만 예전 판을 버린다
+  if (-not $running -and -not $env:GMH_NOSTART) { Done 4 }
+  try { Remove-Item -LiteralPath $script:Backup -Recurse -Force -ErrorAction SilentlyContinue } catch {}
 }
 
 Write-Host ""
@@ -274,7 +319,7 @@ if ($running -or $env:GMH_NOSTART) {
   foreach ($l in (Gmh-LogTail 2)) { Line ("     기록: " + $l) "DarkGray" }
 }
 Line "   · K-에듀파인에서 기안 창을 열면 [공문도우미] 탭이 자동으로 나타납니다."
-Line "     [작성] 탭에서 서식으로 쓰고, [검사] 탭에서 점검합니다."
+Line "     [작성] 탭에 하려는 말을 적으면 공문이 되고, [공문 정돈하기] · [발송 전 점검] 으로 마무리합니다."
 Line "   · 컴퓨터를 켤 때마다 자동으로 실행됩니다."
 Write-Host ""
 if ($how -eq "none") {

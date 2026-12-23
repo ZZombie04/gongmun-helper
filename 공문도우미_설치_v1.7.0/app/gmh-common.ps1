@@ -65,7 +65,7 @@ function Gmh-HostProcesses {
 # 실행 중인 호스트를 멈추고, 완전히 끝날 때까지(파일 잠금이 풀릴 때까지) 기다린다. 남은 개수를 돌려준다.
 function Gmh-StopRunning([int]$WaitMs = 8000) {
   try {
-    if (-not $GMH_SANDBOX -and (Get-Command Stop-ScheduledTask -ErrorAction SilentlyContinue)) {
+    if (-not $GMH_SANDBOX -and -not $GMH_KEEP_TASK -and (Get-Command Stop-ScheduledTask -ErrorAction SilentlyContinue)) {
       Stop-ScheduledTask -TaskName $GMH_TASK -ErrorAction SilentlyContinue
     }
   } catch {}
@@ -147,6 +147,7 @@ function Gmh-OtherUser($Who) {
 # 도우미가 떠 있는 동안 잡는 이름. v1.4.2 부터는 이 세션 · 이 계정마다 하나, v1.4.1 까지는 PC 전체에서 하나였다.
 function Gmh-MutexName {
   if ($env:GMH_MUTEX) { return $env:GMH_MUTEX }
+  if ($GMH_SANDBOX) { return ("Local\GongmunHelperTest-" + $GMH_TASK) }      # 시험 설치는 실제 도우미와 다른 이름을 쓴다
   return ("Local\GongmunHelperTray-" + [Security.Principal.WindowsIdentity]::GetCurrent().User.Value)
 }
 function Gmh-LegacyMutexName {
@@ -298,12 +299,16 @@ function Gmh-RemoveProgramFiles {
 
 # 폴더를 '내용으로' 새로 써서 옮긴다. 복사(CopyFile)는 '인터넷에서 받음' 표시(Zone.Identifier)까지 옮기지만
 # 새로 쓴 파일에는 그 표시가 없다. 쓴 파일 수를 돌려주고, 못 쓰면 예외를 던진다.
+# 넘겨받은 폴더에 섞여 있어도 설치하지 않는 것 — 도는 동안 생기는 사용자의 설정 · 기록(덮어쓰면 안 된다)
+$GMH_USER_ITEMS = @("settings.json", "update.json", "host.log", "install.log", "autologin.log", "autologin-state.json",
+                    "selftest.json", "relaunch.txt", "install-id.txt", "sandbox.txt")
 function Gmh-CopyTree([string]$Src, [string]$Dst) {
   $n = 0
   $srcFull = ([System.IO.Path]::GetFullPath($Src)).TrimEnd('\')
   [void][System.IO.Directory]::CreateDirectory($Dst)
   foreach ($f in (Get-ChildItem -LiteralPath $srcFull -Recurse -File -Force)) {
     $rel = $f.FullName.Substring($srcFull.Length + 1)
+    if ($GMH_USER_ITEMS -contains $rel -or $rel -like "inbox\*") { continue }
     $to = Join-Path $Dst $rel
     [void][System.IO.Directory]::CreateDirectory((Split-Path -Parent $to))
     if (Test-Path -LiteralPath $to) {
@@ -421,7 +426,7 @@ function Gmh-RegisterTask {
     if (Get-Command Register-ScheduledTask -ErrorAction SilentlyContinue) {
       $action  = New-ScheduledTaskAction -Execute $exe -Argument $arg -WorkingDirectory (Gmh-HostDir)
       $trigger = New-ScheduledTaskTrigger -AtLogOn -User ([Security.Principal.WindowsIdentity]::GetCurrent().Name)
-      $set     = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable
+      $set     = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -Priority 5
       try { $set.ExecutionTimeLimit = "PT0S" } catch {}   # 시간 제한 없음(상주)
       # 이 계정 · 로그인했을 때만 · 일반 권한(관리자 권한 창에서 등록해도 도우미는 일반 권한으로 뜬다)
       $prin    = New-ScheduledTaskPrincipal -UserId ([Security.Principal.WindowsIdentity]::GetCurrent().Name) -LogonType Interactive -RunLevel Limited
@@ -431,6 +436,11 @@ function Gmh-RegisterTask {
       return "task"
     }
   } catch {}
+  # 예전에 관리자 권한으로 등록된 작업은 일반 권한으로 바꿀 수 없다. 하는 일이 같으면 그대로 쓴다(바로가기까지 두면 두 번 뜨려 한다)
+  if (Gmh-TaskUsable $exe $arg) {
+    try { if (Test-Path -LiteralPath $GMH_OLD_LNK) { Remove-Item -LiteralPath $GMH_OLD_LNK -Force -ErrorAction SilentlyContinue } } catch {}
+    return "task"
+  }
   # 예약 작업이 안 되면 '시작 바로가기'로 대체(VBS 없이 실행 파일을 직접 가리킴)
   try {
     New-Item -ItemType Directory -Force -Path $GMH_STARTUP | Out-Null
@@ -445,6 +455,18 @@ function Gmh-RegisterTask {
     return "shortcut"
   } catch {}
   return "none"
+}
+
+# 이미 있는 예약 작업이 이 계정에서 같은 명령을 일반 권한으로 띄우는가
+function Gmh-TaskUsable([string]$exe, [string]$arg) {
+  try {
+    $t = Get-ScheduledTask -TaskName $GMH_TASK -ErrorAction Stop
+    $a = @($t.Actions)[0]
+    $me = [Security.Principal.WindowsIdentity]::GetCurrent().Name
+    $u = [string]$t.Principal.UserId
+    return ([string]$t.State -ne "Disabled" -and [string]$a.Execute -eq $exe -and [string]$a.Arguments -eq $arg -and
+            [string]$t.Principal.RunLevel -eq "Limited" -and ($u -eq $me -or $u -eq ($me -split "\\")[-1]))
+  } catch { return $false }
 }
 
 function Gmh-UnregisterTask {
@@ -505,7 +527,7 @@ function Gmh-StartLimited {
     $cmd = Gmh-LaunchCommand
     $action = New-ScheduledTaskAction -Execute $cmd[0] -Argument $cmd[1] -WorkingDirectory (Gmh-HostDir)
     $prin   = New-ScheduledTaskPrincipal -UserId ([Security.Principal.WindowsIdentity]::GetCurrent().Name) -LogonType Interactive -RunLevel Limited
-    $set    = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+    $set    = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -Priority 5   # 적지 않으면 7(낮은 우선순위)이라 뜨는 것도 붙는 것도 느리다
     try { $set.ExecutionTimeLimit = "PT0S" } catch {}
     Register-ScheduledTask -TaskName $GMH_ONCE_TASK -Action $action -Principal $prin -Settings $set -Force -ErrorAction Stop | Out-Null
     $before = (Get-Date).AddSeconds(-2)
