@@ -1,10 +1,10 @@
 {
- "version": "1.8.0",
+ "version": "1.8.1",
  "released": "2026-12-24",
- "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v1.8.0/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v1.8.0_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "a42c249f1351b924c32b205f38ae555b371ef0daff414baf5b14db0aa815b6f0",
+ "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v1.8.1/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v1.8.1_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
+ "sha256": "562bd0fad4101e84ef2928acd57677d4fd916ab557eaa431386e5a10dcb2a561",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "사용설명서와 새 버전 알림이 생겼고, 공문 정돈하기는 [점검·정돈] 탭으로 옮겼습니다.",
+ "notes": "선택 칸을 누르면 K-에듀파인 창이 꺼지던 오류를 고쳤습니다. 꼭 설치해 주세요.",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "gYar2K58qLHsVzDvVUz5BD2xzHGUMGBfNpaKcUjcNjpul0G8xBo/Y0hwo7+HP2K2wOGRC2vMg6qnsRvhaqyHMFjZStxbFqPZvoxeMwKOAj36/98UbZO7X8c4pq3rJ94099PzqgakyGH3EmW/U2m6oNme228V9DM68UGeXukj1stI1IwoJPAe+r+yYzfvQK0yzvO7AbH8cI2iycsGOG53k/Vxwt0cT0c5271D5MQo1oIOMpOLzblSoZ4og61LaF8wTgHd0LnKzkFwvNmPXmf599kH9yfZRTlFaAjzCslBF9WFAUsEjDRBMlGHKcNyctDPPBrB4MGF8Igl0+roLjiEkfpNHXkkpvOO25UFkX0cCL7zi5xE9P2JEff15cxSr2v+J78rt4yhwtmnHfQidTtdoYp+sVYOgEddTEH1BwdeoBj02HT5FSTy9W6yXmVKGEcTLk2pC+l64o7UHb5I0IiFFkRVqThPfJ16x/ss4Rk78wUB0ieViNy1WU0Cy6fzdFPe"
+ "sig": "L818ReHtCJzZrewnuidE7nZya+9X7fLZd08Vo3cdW2agN8Dt/2Ya0OOZHNvvKAWkQtuW99ZYhTnAjWmQ/GWtI6oP4Lw838qMNGoXIoPOjoCA91s79cx2DM+nC096adzDziQjvC9aah+z1zUuQfRrAbuNirRUp47DQlKjBzeIPmkbs5n7KQPGO49W+3A10fpUnuk5Yr4/lXFH7IlLBjvq+Urhzvvix9KRSLwGHqBBEkkgKkVTD3zGfh9ulfOnYEDeBdg+PuqIF7s3Ayy4+4+caNa+tpEJfsPnYudGfPSC4NFTtf0JuoBdkApWYDDbppxKRm5iwOwQuFMu97I1kdk8NqO3yyT3Ztw+b7a/d2PrpPDJ7Fq394YAskhaYDmqTzT5EUleLCfiJwb1gj8bgcIHstq6jGU/yuZErz9CZMWdHmi+Sbh9xGpxsWih2TFEzV9rp+AK2rdn1BXFSDfCFyvYo2KF8JPG7hRtE6Qg2Pn+CfTsszWaLmXN96/Tm92dhC62"
 }

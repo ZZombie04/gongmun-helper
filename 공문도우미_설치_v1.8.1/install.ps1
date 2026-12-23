@@ -33,7 +33,7 @@ if (-not $commonOk) {
   try { . ([scriptblock]::Create([System.IO.File]::ReadAllText($commonPath, [System.Text.Encoding]::UTF8))); $commonOk = $true } catch {}
 }
 
-$VER = "1.8.0"
+$VER = "1.8.1"
 function Line($t, $c = "Gray") { Write-Host $t -ForegroundColor $c }
 $script:Backup = ""
 # 저절로 설치하다 실패했다: 넣어 둔 예전 판을 다시 깔고 띄운다(자동 시작 등록은 그대로다)

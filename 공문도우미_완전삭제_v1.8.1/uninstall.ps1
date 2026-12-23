@@ -118,14 +118,15 @@ public class GmhUninIE {
   [DllImport("oleacc.dll", PreserveSig=false)]
   [return: MarshalAs(UnmanagedType.Interface)]
   public static extern object ObjectFromLresult(IntPtr lResult, ref Guid riid, IntPtr wParam);
+  [DllImport("user32.dll")] static extern int GetWindowLong(IntPtr h, int i);
   static string ClassOf(IntPtr h){ var sb=new StringBuilder(256); GetClassName(h,sb,256); return sb.ToString(); }
   public static List<IntPtr> FindServers(){
     var tops=new List<IntPtr>(); EnumWindows(delegate(IntPtr h, IntPtr p){ tops.Add(h); return true; }, IntPtr.Zero);
     var res=new List<IntPtr>();
+    // 맨 위에 뜬 "Internet Explorer_Server" 는 펼친 선택 목록이다. 손대면 그 창이 꺼진다(host.ps1 IsDocumentHost)
     foreach(var t in tops){
-      if(ClassOf(t)=="Internet Explorer_Server" && !res.Contains(t)) res.Add(t);
       var local=new List<IntPtr>(); EnumChildWindows(t, delegate(IntPtr c, IntPtr p){ local.Add(c); return true; }, IntPtr.Zero);
-      foreach(var k in local){ if(ClassOf(k)=="Internet Explorer_Server" && !res.Contains(k)) res.Add(k); }
+      foreach(var k in local){ if(ClassOf(k)=="Internet Explorer_Server" && (GetWindowLong(k,-16) & 0x40000000)!=0 && !res.Contains(k)) res.Add(k); }
     }
     return res;
   }
