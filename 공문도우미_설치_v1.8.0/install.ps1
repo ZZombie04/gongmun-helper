@@ -33,7 +33,7 @@ if (-not $commonOk) {
   try { . ([scriptblock]::Create([System.IO.File]::ReadAllText($commonPath, [System.Text.Encoding]::UTF8))); $commonOk = $true } catch {}
 }
 
-$VER = "1.7.0"
+$VER = "1.8.0"
 function Line($t, $c = "Gray") { Write-Host $t -ForegroundColor $c }
 $script:Backup = ""
 # 저절로 설치하다 실패했다: 넣어 둔 예전 판을 다시 깔고 띄운다(자동 시작 등록은 그대로다)
@@ -151,6 +151,11 @@ try {
   try { $keepId = ([System.IO.File]::ReadAllText((Join-Path $GMH_DEST "install-id.txt"))).Trim() } catch {}
   $leftOld = @(Gmh-RemoveProgramFiles)
   $count = Gmh-CopyTree $Source $GMH_DEST
+  # 사용설명서(트레이 메뉴 · 도우미의 [?] 가 연다). 열어 둔 채여서 못 바꾸면 있던 것을 그대로 둔다
+  try {
+    $man = Join-Path $root "사용설명서.pdf"
+    if (Test-Path -LiteralPath $man) { [System.IO.File]::WriteAllBytes((Join-Path $GMH_DEST "사용설명서.pdf"), [System.IO.File]::ReadAllBytes($man)) }
+  } catch { Gmh-Log ("사용설명서를 넣지 못함: " + $_.Exception.Message) }
   # v1.4.3 까지의 자동 로그인 기록에는 비밀번호 글자 수 · 인증서 이름이 적혔다 — 그런 기록이면 지운다(이 판은 적지 않는다)
   try {
     $al = Join-Path $GMH_DEST "autologin.log"
@@ -319,8 +324,9 @@ if ($running -or $env:GMH_NOSTART) {
   foreach ($l in (Gmh-LogTail 2)) { Line ("     기록: " + $l) "DarkGray" }
 }
 Line "   · K-에듀파인에서 기안 창을 열면 [공문도우미] 탭이 자동으로 나타납니다."
-Line "     [작성] 탭에 하려는 말을 적으면 공문이 되고, [공문 정돈하기] · [발송 전 점검] 으로 마무리합니다."
+Line "     [작성] 탭에 하려는 말을 적으면 공문이 되고, [점검·정돈] 탭에서 정돈하고 점검해 마무리합니다."
 Line "   · 컴퓨터를 켤 때마다 자동으로 실행됩니다."
+Line "   · 사용설명서는 트레이 아이콘을 오른쪽 단추로 눌러 [사용설명서] 를 고르면 열립니다."
 Write-Host ""
 if ($how -eq "none") {
   Line "   ※ 백신·보안 정책이 자동 시작 등록을 막았을 수 있습니다. 사용법.txt 7번을 보세요." "Yellow"

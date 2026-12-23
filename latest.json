@@ -1,10 +1,10 @@
 {
- "version": "1.7.0",
- "released": "2026-12-23",
- "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v1.7.0/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v1.7.0_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "3ac644571742ad10175c76ab18cdd077f417f2fd3cee88866d85f5ba832ff2ea",
+ "version": "1.8.0",
+ "released": "2026-12-24",
+ "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v1.8.0/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v1.8.0_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
+ "sha256": "a42c249f1351b924c32b205f38ae555b371ef0daff414baf5b14db0aa815b6f0",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "공문 정돈하기 단추, 수신자 알아서 맞춰 넣기, 찾은 공문 본문 바로 보기, 더 촘촘한 서식·맞춤법 점검이 들어갔습니다. 다음 판부터는 저절로 설치됩니다.",
+ "notes": "사용설명서와 새 버전 알림이 생겼고, 공문 정돈하기는 [점검·정돈] 탭으로 옮겼습니다.",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "RdKsqwkE9gJ3ogONrWfv8pGimb+Ke4MmRlMy08WEeuAtaNVaP7qcnmFQxHeIeb6C/mS/8SrpphyQZsodJ9MgM9uPuIeR5CH6SfJgze0icgeqHB1mSwKcBw9tDP5ZdruJsQGRSvR10I2v1GWfec5abrxgFF3n53sDEzTT9pPByl4tU5Nn9GMUe3rSUkzOizhlvvAC54hlXLmxZLJ2XC1z7O8Zml6tQWwGz9xU6P08yUp06D6pFl2CBw0VAGDDmrw6inkLYHubp4baAu9hBoVOJ9RjWp/StzvqdvVOisUzqFYy30wNKsLhoqpxcgfTKLYugbKA/GRCn+IKpOPZy2gmkNNIsd2bgV/OsSX/1E+hvVAZ0ho4Yb+ZcSgRylEFjWYeFsABl2ll1xLb+G5RMAf4Yg4/qJi5dcWQRwIRP4slqJeubbvPj3y7nPLgGoHP3s30apyi94kRDigBBSyw/vR3dl5iqaiDrAAjQgAyVFGgjfkHRWlFAJ/YmeMHfOil0zuq"
+ "sig": "gYar2K58qLHsVzDvVUz5BD2xzHGUMGBfNpaKcUjcNjpul0G8xBo/Y0hwo7+HP2K2wOGRC2vMg6qnsRvhaqyHMFjZStxbFqPZvoxeMwKOAj36/98UbZO7X8c4pq3rJ94099PzqgakyGH3EmW/U2m6oNme228V9DM68UGeXukj1stI1IwoJPAe+r+yYzfvQK0yzvO7AbH8cI2iycsGOG53k/Vxwt0cT0c5271D5MQo1oIOMpOLzblSoZ4og61LaF8wTgHd0LnKzkFwvNmPXmf599kH9yfZRTlFaAjzCslBF9WFAUsEjDRBMlGHKcNyctDPPBrB4MGF8Igl0+roLjiEkfpNHXkkpvOO25UFkX0cCL7zi5xE9P2JEff15cxSr2v+J78rt4yhwtmnHfQidTtdoYp+sVYOgEddTEH1BwdeoBj02HT5FSTy9W6yXmVKGEcTLk2pC+l64o7UHb5I0IiFFkRVqThPfJ16x/ss4Rk78wUB0ieViNy1WU0Cy6fzdFPe"
 }
