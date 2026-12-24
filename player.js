@@ -1,4 +1,4 @@
-window.FILM_V="bf959870";
+window.FILM_V="e68663be";
 
 (function () {
 'use strict'
@@ -7,14 +7,15 @@ var fmt = function (s) { s = Math.max(0, Math.floor(s + .02)); return Math.floor
 function fit() { var r = fr.getBoundingClientRect(), k = Math.min(r.width / 1920, r.height / 1080); film.style.transform = 'translate(' + ((r.width - 1920 * k) / 2).toFixed(1) + 'px,' + ((r.height - 1080 * k) / 2).toFixed(1) + 'px) scale(' + k + ')' }
 function a(i) { if (!P.chapters[i]) return null; if (!au[i]) { var x = new Audio(); x.preload = 'auto'; x.src = 'a/' + ('0' + i).slice(-2) + '.mp3?v=' + V; x.preservesPitch = true; x.onended = function () { if (i === ci && !silent) next(true) }; x.onwaiting = function () { if (i === ci && want && !silent) ld(true) }; x.onplaying = function () { ld(false) }; au[i] = x } return au[i] }
 var ldT = 0; function ld(on) { clearTimeout(ldT); if (on) ldT = setTimeout(function () { $('ld').hidden = false }, 350); else $('ld').hidden = true }
-function now() { return silent ? vt : cur ? cur.currentTime : 0 }
+function here() { if (seekTo !== null && cur && cur.readyState >= 1 && !cur.seeking && cur.currentTime >= seekTo - .3) seekTo = null; return seekTo === null }   // 옮길 자리까지 소리가 준비됐는지
+function now() { return silent ? vt : !cur ? 0 : here() ? cur.currentTime : seekTo }
 function mark() { fr.classList.toggle('pn', want); $('pl').setAttribute('aria-label', want ? '일시 정지' : '재생') }
 function load(i, t, play) {
 if (cur) cur.pause(); ci = Math.max(0, Math.min(P.chapters.length - 1, i)); var c = P.chapters[ci], n = ++tok; t = Math.max(0, Math.min(c.dur - .05, t || 0)); vt = t
 cur = a(ci); cur.playbackRate = rate; cur.muted = fr.classList.contains('mt'); var set = function () { if (n === tok) try { cur.currentTime = t } catch (e) {} }
 if (cur.readyState >= 1) set(); else cur.addEventListener('loadedmetadata', set, { once: true })
 seekTo = t; for (var k in au) if (Math.abs(k - ci) > 1) { au[k].removeAttribute('src'); au[k].load(); delete au[k] }
-want = !!play; mark(); if (play) go(); draw(t, true); setTimeout(function () { if (n === tok && !silent) a(ci + 1); warm(ci, 0) }, 900); hash()
+want = !!play; mark(); if (play) go(); draw(t, true); setTimeout(function () { if (n === tok && !silent) a(ci + 1); warm(ci, FILM.at(ci, t)) }, 900); hash(t)
 }
 function go() {
 fr.classList.add('go'); fr.classList.remove('wait'); want = true; mark(); last = performance.now(); if (silent) return Promise.resolve(true)
@@ -23,7 +24,7 @@ var n = tok; ld(cur.readyState < 3); return cur.play().then(function () { ld(fal
 function pause() { want = false; if (cur) cur.pause(); mark(); show() }
 function next(auto) { if (ci + 1 < P.chapters.length) load(ci + 1, 0, want || auto); else { pause(); draw(P.chapters[ci].dur - .4, true) } }
 function sound() { if (!silent) return; silent = false; $('son').hidden = true; fr.classList.remove('mt') }
-function seek(g, play) { var i = P.chapters.length - 1; while (i && g < P.chapters[i].start) i--; var t = g - P.chapters[i].start, p = play === undefined ? want : play; if (i !== ci) load(i, t, p); else { vt = t; seekTo = t; try { cur.currentTime = t } catch (e) {} if (p && !want) go(); draw(t, true); hash() } }
+function seek(g, play) { var i = P.chapters.length - 1; while (i && g < P.chapters[i].start) i--; var t = g - P.chapters[i].start, p = play === undefined ? want : play; if (i !== ci) load(i, t, p); else { vt = t; seekTo = t; try { cur.currentTime = t } catch (e) {} if (p && !want) go(); draw(t, true); hash(t) } }
 var seg, lt = -1, lsc = ''
 function draw(t, force) {
 var c = P.chapters[ci]; t = Math.max(0, Math.min(c.dur - .02, t)); if (!force && Math.abs(t - lt) < .001) return; lt = t
@@ -36,9 +37,9 @@ if (lsc !== id) { lsc = id; $('nw').textContent = (c.n ? c.n + '. ' : '') + c.ti
 var wk = '', idle = window.requestIdleCallback || function (f) { return setTimeout(f, 60) }
 function warm(c, i) { var k = c + '.' + i; if (wk === k) return; wk = k; idle(function () { if (wk !== k) return; var C = P.chapters[c], q = C.scenes[i + 1] ? [c, i + 1] : P.chapters[c + 1] ? [c + 1, 0] : null, keep = [C.scenes[i].id]; if (q) { FILM.mount(q[0], q[1]); keep.push(P.chapters[q[0]].scenes[q[1]].id) } if (FILM.cur) keep.push(FILM.cur); FILM.drop(keep) }, { timeout: 1500 }) }
 function loop(n) {
-if (want) { if (silent) { vt += Math.min(.1, (n - last) / 1000) * rate; if (vt >= P.chapters[ci].dur) next(true); else draw(vt) } else if (cur && !cur.seeking) { var x = cur.currentTime; if (!cur.paused && lt >= 0 && x < lt && lt - x < .06) x = lt; draw(x) } } last = n; requestAnimationFrame(loop)
+if (want) { if (silent) { vt += Math.min(.1, (n - last) / 1000) * rate; if (vt >= P.chapters[ci].dur) next(true); else draw(vt) } else if (cur && here() && !cur.seeking) { var x = cur.currentTime; if (!cur.paused && lt >= 0 && x < lt && lt - x < .06) x = lt; draw(x) } } last = n; requestAnimationFrame(loop)
 }
-function hash() { var c = P.chapters[ci], i = FILM.at(ci, now()); history.replaceState(null, '', ci || i ? '#' + c.scenes[i].id : location.pathname + location.search) }
+function hash(t) { var c = P.chapters[ci], i = FILM.at(ci, t); history.replaceState(null, '', ci || i ? '#' + c.scenes[i].id : location.pathname + location.search) }
 function fromHash() { var h = decodeURIComponent(location.hash.slice(1)); for (var i = 0; i < P.chapters.length; i++) for (var j = 0; j < P.chapters[i].scenes.length; j++) if (P.chapters[i].scenes[j].id === h || (P.chapters[i].id === h && !j)) return [i, P.chapters[i].scenes[j].start + (j ? .02 : 0)]; return null }
 function list() {
 var o = '', e = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;') }
