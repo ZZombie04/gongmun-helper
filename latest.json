@@ -2,9 +2,9 @@
  "version": "2.0.0",
  "released": "2026-12-25",
  "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.0/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.0_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "5d4f4044e603c052df866c921e7b58f40f602a93589ef4ab2ece7d9a18252411",
+ "sha256": "79214da18dc62e57e24383908132009538a216fa498f7481f3c08ec3568fc4a0",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "접수하거나 기안한 공문에서 제출기한을 찾아 캘린더에 추가",
+ "notes": "공문에서 제출기한과 행사 날짜를 찾아 물어보고 등록합니다. 사용설명 영상을 볼 수 있습니다.",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "P0ttcJVnsT/hfuKpOzSbhT1FPXEIlvYpKy3iRClHZO4RXau8K/owjv0Pes/IlFxm5mtovw3c6MSFxMZ51JmaS7QJTfdKK+7JPRiuO350H86RvXiuazJx/ht2KfN47guyN6tqL48eHkXwdtuau2PnVqDGCnY5ZiJPINAz6FhqRF51ML/mHMtZ0kRA8x+CwScA5rTEodjv+FI2MsT9dYOISGCHFj/a/278/HbMdZ5zMumjV+MlAJrjRQpOUae43IKHd3sIKcE4eFuXD01neybm3r62PTEUDrtfZO5rty5B0rHOfRwvA0zFIQi4fLPRe9TgYkrc8s4OScdgvHNbWWm50Ed5lf9lxgIs5vIVjuBldxDham6W8ZNp4BSFF89tsGoBzdwBjNjFfVFmLGdkwftYH7QfwNWTrdAI3woteTUX+RN32rcISJAXIi+B7scOm1c/oXZRrgP0qEByE1vxI/NcZn0MCqIx1CxbGt4XN3LXCJqfWXb80vlalGiDF7I2fHq4"
+ "sig": "c+OHNaS7goO+D+GwHxhg+hL1REs+dHA4IO89WyYX1snD0VBzLJh5RJFwN7ItS+c8iBhBAMmjGBcZIur1/zEQDY/zS66WzprB59rL1T5vblk8SUg+jy9ygrXGhBBX/D0QrKLVCrAIBTijw//cickhBVKTU+ieXR0DyljPJgPNWEiQxidcGZy1ZxQjjlXKBAYmyVqywH2mlB+rncfQFP7YrW2yjYBhSkC/nbpDnmwpYlLhgACmVKGYV/5J+1oKmSl6oxbD2BlBGgb+4qIVE8gaAegHEQSQ439Jr5sOgbKK6zkXNRbiPt5zUZ22VUUnEGQuYAhEBIzETxS1/Yii3MYLuS04Ilv3SFYqLywDK5v0yp2zw/K9y21TyeuxiLGJBhY4kBSi0aRGFVdrFqSlc1ALn9MngM1p0HMZi0d8HR+ey6yuf4BZJUgvwj6WxIfKwTw10lrH3B3Vk4oDgnyaTFnFsf6ZS7MH9EpTWT+djP9JjC4uBZfo0CmEr7ofjlhxr96h"
 }

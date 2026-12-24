@@ -7,6 +7,7 @@
   <a href="사용설명서.pdf"><img src="https://img.shields.io/badge/manual-PDF-1f55b5" alt="사용설명서 PDF"></a>
 </p>
 <p align="center">
+  <a href="#사용설명-영상">사용설명 영상</a> ·
   <a href="#설치">설치</a> ·
   <a href="#기능">기능</a> ·
   <a href="#동작-방식">동작 방식</a> ·
@@ -20,6 +21,39 @@
 공문 도우미는 K-에듀파인 문서 창에 붙는 **패널**과 PC에서 따로 여는 **도우미 창**으로 구성됩니다. 패널에서는 공문을 쓰고 점검하고 수신자를 넣습니다. 도우미 창에서는 제출기한을 관리하고 문서를 검색, 변환, 취합합니다.
 
 문서는 모두 PC 안에서 처리합니다. 외부 서버나 AI 서비스를 사용하지 않습니다.
+
+## 사용설명 영상
+
+<p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><img src="images/film.webp" width="860" alt="공문 도우미 사용설명 영상 미리 보기"></a></p>
+
+<p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><b>설명 페이지에서 보기</b></a> · <a href="https://zzombie04.github.io/gongmun-helper/gongmun-helper-guide.mp4">동영상 내려받기(mp4)</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
+
+설치부터 문제 해결까지 모든 기능을 화면과 음성으로 설명합니다. 전체 길이는 33분이고, 설명 페이지에서는 필요한 기능만 골라 볼 수 있습니다. 자막이 있어 소리 없이 봐도 됩니다.
+
+<details>
+<summary>차례</summary>
+
+| 시작 | 장 | 내용 |
+| ---: | --- | --- |
+| 0:46 | [설치하기](https://zzombie04.github.io/gongmun-helper/#setup) | 설치 방법 두 가지 · 명령으로 설치하기 · 파일로 설치하기 · 설치 확인하기 |
+| 2:25 | [화면 익히기](https://zzombie04.github.io/gongmun-helper/#look) | 공문도우미 탭 · 옮기기, 투명도 · 창마다 다른 모습 · 도우미 창 |
+| 3:52 | [공문 쓰기](https://zzombie04.github.io/gongmun-helper/#write) | 간편 작성 · 알아듣는 말 · 공문 서식 383종 · 초안 다듬기 · 본문에 넣기 |
+| 6:45 | [점검하고 정돈하기](https://zzombie04.github.io/gongmun-helper/#check) | 점검하기 · 하나씩 고치기 · 점검하는 내용 · 공문 정돈하기 |
+| 8:52 | [공개여부와 공문표시제](https://zzombie04.github.io/gongmun-helper/#open2) | 공개여부 추천 · 공문표시제 넣기 |
+| 10:13 | [결재선과 수신자](https://zzombie04.github.io/gongmun-helper/#send) | 결재선, 자동발송 · 수신자 넣기 · 학교 이름 적는 법 · 수신자 그룹 |
+| 12:29 | [공문 찾기와 결재 확인](https://zzombie04.github.io/gongmun-helper/#find) | 지난 공문 찾기 · 공문 읽고 새로 쓰기 · 결재할 공문 확인 |
+| 14:03 | [제출기한 관리](https://zzombie04.github.io/gongmun-helper/#due) | 제출기한 달력 · 공문에서 일정 찾기 · 시작 날짜 정하기 · 학교 제출, 도교육청 제출 · 찾은 일정 확인하기 · 기한을 찾는 기준 · 일정 고치기, 알림 · 휴대전화 캘린더 연동 |
+| 19:11 | [문서 검색과 작성](https://zzombie04.github.io/gongmun-helper/#search) | 검색 준비 · 문서 검색 · 기억나는 대로 찾기 · 공문 서식 409종 · 문서 일괄 작성 |
+| 21:43 | [파일 다루기](https://zzombie04.github.io/gongmun-helper/#files) | 파일 변환 · 용량 줄이기 · PDF 편집 · 압축 · 이름 변경, 사진대지 |
+| 23:55 | [자료 정리와 계산](https://zzombie04.github.io/gongmun-helper/#data) | 자료 취합 · 취합 방식 · 명단 대조 · 문서 비교 · 개인정보 가리기 · 날짜, 강사료, 산출내역 · 생활기록부 점검 |
+| 27:02 | [자동 로그인과 설정](https://zzombie04.github.io/gongmun-helper/#login) | 화면 보호기 암호 먼저 · 자동 로그인 켜기 · 자동으로 로그인하기 · 아이콘 메뉴 · 소속, 업데이트, 설정 |
+| 29:48 | [브라우저 확장](https://zzombie04.github.io/gongmun-helper/#ext) | 확장 추가하기 · 제출기관 추가 · 장바구니 품의 |
+| 31:22 | [문제가 생겼을 때](https://zzombie04.github.io/gongmun-helper/#help) | 이럴 때는 이렇게 |
+| 32:14 | [개인정보와 보안](https://zzombie04.github.io/gongmun-helper/#end) | 자료를 다루는 방법 · 프로그램 삭제 · 마치는 말 |
+
+</details>
+
+영상의 화면은 설명을 위해 다시 그린 것입니다. 학교, 사람, 전화번호, 공문 내용은 모두 예시입니다.
 
 ## 설치
 
@@ -144,7 +178,7 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 이 저장소에는 설치 파일과 설명만 있습니다. 원본 코드는 공개하지 않습니다.
 
 ```
-SHA-256  5d4f4044e603c052df866c921e7b58f40f602a93589ef4ab2ece7d9a18252411
+SHA-256  79214da18dc62e57e24383908132009538a216fa498f7481f3c08ec3568fc4a0
 ```
 
 ## 저작권
