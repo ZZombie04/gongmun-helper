@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공문 도우미 사용설명</title>
+<meta name="description" content="K-에듀파인 공문 작성과 PC 문서 업무를 돕는 공문 도우미의 사용법을 화면과 음성으로 설명합니다.">
+<meta property="og:title" content="공문 도우미 사용설명">
+<meta property="og:description" content="설치부터 공문 쓰기, 제출기한, 자료 취합까지 33분 동안 하나씩 보여 드립니다.">
+<meta property="og:image" content="https://zzombie04.github.io/gongmun-helper/poster.jpg">
+<meta name="theme-color" content="#0c1833">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="page.css?v=bf959870">
+</head>
+<body>
+<header class="hd"><a class="lg" href="#top"><img src="icon.png" alt="" width="28" height="28">공문 도우미 <span>사용설명</span></a><nav><a href="#list">차례</a><a href="https://github.com/ZZombie04/gongmun-helper/raw/main/사용설명서.pdf">설명서 PDF</a><a class="dl" href="https://github.com/ZZombie04/gongmun-helper#설치">설치하기</a></nav></header>
+<main id="top">
+<section class="th" aria-label="사용설명 영상">
+  <div class="fr" id="fr">
+    <div class="stage" id="stage"><div class="film" id="film"></div></div>
+    <img class="po" id="po" src="poster.jpg" alt="공문 도우미 사용설명">
+    <button class="big" id="big" type="button" aria-label="재생"><svg viewBox="0 0 64 64"><path d="M22 14l28 18-28 18z"/></svg></button>
+    <button class="son" id="son" type="button" hidden><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11" class="l"/></svg>소리 켜고 처음부터 보기</button>
+    <div class="ld" id="ld" hidden>불러오는 중</div>
+    <div class="ct" id="ct">
+      <div class="bar" id="bar" role="slider" tabindex="0" aria-label="재생 위치" aria-valuemin="0"><div class="sg" id="sg"></div><div class="tip" id="tip"></div></div>
+      <div class="bt">
+        <button id="pl" type="button" aria-label="재생"><svg viewBox="0 0 24 24"><path class="p" d="M8 5l11 7-11 7z"/><path class="s" d="M7 5h3.600v14H7zM13.400 5H17v14h-3.600z"/></svg></button>
+        <button id="pv" type="button" aria-label="이전 장"><svg viewBox="0 0 24 24"><path d="M6 6h2.400v12H6zM19 6v12l-9.500-6z"/></svg></button>
+        <button id="nx" type="button" aria-label="다음 장"><svg viewBox="0 0 24 24"><path d="M15.600 6H18v12h-2.400zM5 6l9.500 6L5 18z"/></svg></button>
+        <button id="mu" type="button" aria-label="소리 끄기"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="l on" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/><path class="l off" d="M15.500 9.500l5 5M20.500 9.500l-5 5"/></svg></button>
+        <span class="tm"><b id="t0">0:00</b> / <span id="t1">0:00</span></span>
+        <span class="nw" id="nw"></span>
+        <button class="tx" id="sp" type="button" aria-label="재생 속도">1배속</button>
+        <button class="tx" id="cc" type="button" aria-pressed="true">자막</button>
+        <button id="fs" type="button" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path class="l" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="ls" id="list">
+  <div class="lh"><h1>기능별로 보기</h1><label class="se"><svg viewBox="0 0 24 24"><path class="l" d="M10.500 17a6.500 6.500 0 1 1 0-13 6.500 6.500 0 0 1 0 13zM15.500 15.500L20 20"/></svg><input id="q" type="search" placeholder="수신자, 제출기한, 취합…" autocomplete="off" aria-label="기능 찾기"></label></div>
+  <ol id="chs"></ol>
+  <p class="no" id="no" hidden>찾는 말이 없습니다.</p>
+</section>
+<section class="gt">
+  <div><h2>설치</h2><p>Windows 키+R을 누르고 아래 명령을 붙여넣어 실행합니다. 관리자 권한은 필요 없습니다.</p><div class="cmd"><code id="cmd">powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/ZZombie04/gongmun-helper/main/install-online.ps1 | iex"</code><button type="button" id="cp">복사</button></div><p class="sm"><a href="https://github.com/ZZombie04/gongmun-helper#설치">파일로 설치하는 방법</a></p></div>
+  <div><h2>더 볼 것</h2><ul><li><a href="https://github.com/ZZombie04/gongmun-helper/raw/main/사용설명서.pdf">사용설명서 PDF(65쪽)</a></li><li><a href="gongmun-helper-guide.mp4" download>동영상 내려받기(mp4)</a></li><li><a href="https://github.com/ZZombie04/gongmun-helper">GitHub 저장소</a></li></ul></div>
+</section>
+</main>
+<footer><p>화면은 설명을 위해 다시 그린 것이며 업무포털과 K-에듀파인에 접속하지 않습니다. 학교, 사람, 전화번호, 공문 내용은 모두 예시입니다.</p><p>제작 · 평택교육지원청 장학사 강주원 &nbsp; 글꼴 Pretendard, Paperlogy(SIL OFL 1.1)</p></footer>
+<script src="film.js?v=bf959870" defer></script>
+<script src="player.js?v=bf959870" defer></script>
+</body>
+</html>
