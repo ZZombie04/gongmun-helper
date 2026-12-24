@@ -26,15 +26,15 @@
 
 <p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><img src="images/film.webp" width="860" alt="공문 도우미 사용설명 영상 미리 보기"></a></p>
 
-<p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><b>설명 페이지에서 보기</b></a> · <a href="https://zzombie04.github.io/gongmun-helper/gongmun-helper-guide.mp4">동영상 내려받기(mp4)</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
+<p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><b>설명 페이지에서 보기</b></a> · 동영상(mp4) <a href="https://zzombie04.github.io/gongmun-helper/gongmun-helper-guide-1.mp4">1부 설치~제출기한</a>, <a href="https://zzombie04.github.io/gongmun-helper/gongmun-helper-guide-2.mp4">2부 문서 검색~보안</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
 
 설치부터 문제 해결까지 모든 기능을 화면과 음성으로 설명합니다. 전체 길이는 33분이고, 설명 페이지에서는 필요한 기능만 골라 볼 수 있습니다. 자막이 있어 소리 없이 봐도 됩니다.
 
 <details>
 <summary>차례</summary>
 
-| 시작 | 장 | 내용 |
-| ---: | --- | --- |
+| 시작 | 장&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 |
+| ---: | :--- | :--- |
 | 0:46 | [설치하기](https://zzombie04.github.io/gongmun-helper/#setup) | 설치 방법 두 가지 · 명령으로 설치하기 · 파일로 설치하기 · 설치 확인하기 |
 | 2:25 | [화면 익히기](https://zzombie04.github.io/gongmun-helper/#look) | 공문도우미 탭 · 옮기기, 투명도 · 창마다 다른 모습 · 도우미 창 |
 | 3:52 | [공문 쓰기](https://zzombie04.github.io/gongmun-helper/#write) | 간편 작성 · 알아듣는 말 · 공문 서식 383종 · 초안 다듬기 · 본문에 넣기 |
