@@ -1,10 +1,10 @@
 {
- "version": "1.8.1",
- "released": "2026-12-24",
- "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v1.8.1/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v1.8.1_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "562bd0fad4101e84ef2928acd57677d4fd916ab557eaa431386e5a10dcb2a561",
+ "version": "2.0.0",
+ "released": "2026-12-25",
+ "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.0/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.0_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
+ "sha256": "da4dd4d5f0efba1a4e7eb41764ceded4e90c42f5bc2e4e5cbe95b3a540324670",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "선택 칸을 누르면 K-에듀파인 창이 꺼지던 오류를 고쳤습니다. 꼭 설치해 주세요.",
+ "notes": "제출기한 캘린더, 내 컴퓨터 문서 검색, 파일 변환과 자료 취합 등 새 기능을 추가했습니다.\n- 접수한 공문의 제출기한을 캘린더에 저장하고 알림\n- 내 컴퓨터 문서 검색(이름, 내용, 기간, 형식)\n- 파일 변환, 용량 줄이기, PDF 편집, 압축\n- 자료 취합, 명단 대조, 문서 일괄 작성\n- 개인정보 가리기, 문서 비교, 사진대지\n- 날짜, 강사료, 산출내역 계산과 생활기록부 점검\n- 자주 쓰는 수신자를 그룹으로 저장\n- 소속 교육청 선택, 업무포털 팝업 모두 닫기",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "L818ReHtCJzZrewnuidE7nZya+9X7fLZd08Vo3cdW2agN8Dt/2Ya0OOZHNvvKAWkQtuW99ZYhTnAjWmQ/GWtI6oP4Lw838qMNGoXIoPOjoCA91s79cx2DM+nC096adzDziQjvC9aah+z1zUuQfRrAbuNirRUp47DQlKjBzeIPmkbs5n7KQPGO49W+3A10fpUnuk5Yr4/lXFH7IlLBjvq+Urhzvvix9KRSLwGHqBBEkkgKkVTD3zGfh9ulfOnYEDeBdg+PuqIF7s3Ayy4+4+caNa+tpEJfsPnYudGfPSC4NFTtf0JuoBdkApWYDDbppxKRm5iwOwQuFMu97I1kdk8NqO3yyT3Ztw+b7a/d2PrpPDJ7Fq394YAskhaYDmqTzT5EUleLCfiJwb1gj8bgcIHstq6jGU/yuZErz9CZMWdHmi+Sbh9xGpxsWih2TFEzV9rp+AK2rdn1BXFSDfCFyvYo2KF8JPG7hRtE6Qg2Pn+CfTsszWaLmXN96/Tm92dhC62"
+ "sig": "PNBs63msj9colE573AmjxcGvsh7K1gMUJcbf9AZhFGft+yoNtqkrd94bY88dJGgXpPx3/4M5iZmiHIYAHLQOjFyksCKk3OInU6Hm7RPkh2ecsS9x2qebwnssLH7RfppwQutnqD3En3tWYRrH2VAs17yt/txFHFEWWw7msY+61TzSsn/YYQu6vGTp50IjktAeiewxmBHp8tQLZGCjwFGot/biii2HYaD+LDsm0O02AtKBWlqxUqx3o5WCY379b0HmUjwN0aX7V7nDp/gbE3qhMRZUnZEbJ880Hmnr3GopAEtW+6V/orf4GfXhhHTTCmcrQZo5accZdh8DrGMeGpgAIXl0IGOoja4tIOUGWMIguWfqOm7aQ208GSDCPVuaAQmRan2kyXI8DSrr2lgGOx3Ifg4TzWrQzq0CLszDY87ZzzqKjdJHy1WoWSzN0oamGFQOj+4s77xQZ54bKjV7FmWXsUVUq1L4jDcASjOUUTQ3TFrNtQ9PPT0z+wTt+fk7lwIe"
 }

@@ -36,6 +36,7 @@ try {
   $wc.Headers.Set("User-Agent", "GongmunHelper-OnlineSetup")
   $wc.DownloadFile([string]$info.zip, $zip)
 
+  if ([string]$info.sha256 -notmatch '^[0-9a-fA-F]{64}$') { throw (U "\uD655\uC778\uAC12(SHA-256)\uC774 \uC5C6\uC5B4 \uC124\uCE58\uD558\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.") }
   if ($info.sha256) {
     $h = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash
     if ($h.ToLower() -ne ([string]$info.sha256).Trim().ToLower()) { throw (U "\uB0B4\uB824\uBC1B\uC740 \uD30C\uC77C\uC758 \uD655\uC778\uAC12(SHA-256)\uC774 \uC548\uB0B4\uC640 \uB2E4\uB985\uB2C8\uB2E4. \uC7A0\uC2DC \uB4A4 \uB2E4\uC2DC \uD574 \uBCF4\uC138\uC694.") }
