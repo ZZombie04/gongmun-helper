@@ -2,9 +2,9 @@
  "version": "2.0.2",
  "released": "2026-12-25",
  "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.2/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.2_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "0a581599079baa4ebca366fa5a03636a71fe8e8c4cd11dcb6c0790f0d8b6e52d",
+ "sha256": "08cd635b8feba8afe3e7942b98b825d3ca6d20f1484e4b102b9178ed4fd68baa",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "바로 처리, 간편 작성의 문장 이해 개선",
+ "notes": "간편 작성 정확도와 이전 버전 정리 후 설치",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "WMUTgdeKePYJoMdLPmbCk0V5WnNIcTobxSSmOvTDukkb/anDmljmzVEvFENw7lueBXPD8WbI3Kb/FiQcbRMx2wDl/w2d5sZU4sxX8twzTXPfnRB+JWhGWS0yLLaggtViPeYsoR4IumfjM98n7zS+mfcJVxVnWF8SDjELjjrhuctvuUQoVqcJxl+24sDUgh1P/A6m8USaJAS6XA44dQHes+ypp0bJb89abphV4nlSIL3TVL0EzNlHRzhesjv/gXeY8Xg7Sw5iozHSoBite6kIih86ibP9675SLuKVuV2NAJS/4JTEkSgJ6T3qnnYXSukJ2n2oPXIgUPCMVnam+eksw5Qv9qw71RTcJ0wN1YlTPccr6IyXEpMP5Krg9UQ2NmkwlDrmWdXl1EDyNNXQsPKzeS39Ts9RnhfxlK5ZDdtqtAkSqg2QCS6bFQvTdjpbm08v4yW1zwkzk7ZTDvfv/udfCj+C4s/fEUZRodgwp1UQedBi7CqRcgR5a2bqbBQhH2pj"
+ "sig": "U4ZrpIQtb827NRCRi6f1dKWkgRRHyDrHi9UJXQGlU/zrAyBcgiAdkGixCH5HSecaxF6nYDpnC+Xuv5BkkChOjE9NVu+TvTvYcYzXNVyYjq3WVmFpcHU02p4m1ku25OVlDXQGV5aScq4xnbJBCMcgcCOGZiWol4rrPfdFWLp6xZ8pMdw1q6D1GmFo6ZgDveCTAArdfTm2CVOsen1FKVCSZ8hF8KfZqqkw1QG4AQzGUbIAkpCv+WD2/t6C9XbT2TxhJKnT6xWcisKavP94QJG54FH91B1nrH85lufwy/zlzPP9S5XVrMam39tt2z6g7f01Ggi2wQh44ZKPgIeZyW1/T1FAWT0hqtVYJpwWdH6kGg7jWN+5FUjUssHFFEVoKXCDxB0lQYxFaXnaQJzSjCM4QHn/eIOdUm3pQEz7UBATUsB1eg7ya0yqm/TUqKumeP5jxUtruZ+chuACtj+ov94m37rgmxbKs5AIu0VoDXAwhMJY7FubWnZ7pgQK2YBN1/0m"
 }
