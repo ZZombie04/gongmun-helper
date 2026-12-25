@@ -2,9 +2,9 @@
  "version": "2.0.3",
  "released": "2026-12-25",
  "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.3/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.3_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "69ee994302a16b81b827ebd5e995fbfc893bb1b1e57837045dbf37c9e3ad64bc",
+ "sha256": "7859b36815809c178572bffcec9102b516dae46d151f5017c808fcd2d8be02fa",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "간편 작성에서 긴 글이 느려지던 문제와 요일만 적은 변경 문장의 오류를 고쳤습니다",
+ "notes": "공문표시제를 넣은 뒤 새 글을 넣어도 학교실행표가 남고, 표 위에 빈 줄 두 개가 들어갑니다. 긴 글이 느려지던 문제도 고쳤습니다",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "HLeGGaEX2kCsW3KriwWGxR9RBQJvosTO02zShw9mBFCZnFGt3tVA1K9Z0/xj8OCGjff/6fXoXoi/4UZ7ZfCK2gLGt4RLXL6y3ySBsda8vQXSdx9Hoy3zlaeroZHeoovIUTnrmBM2T24G0R4wllhV/CKdHqZ/SxGYIQf2zBvkoz2IPyr8TyLLPIBj4Vq4IXrYWVP/bvlbmSgexdWLiKC5qKA54KUO4KKBHy1rM1oqvMFHsvQnffq59Bh7B9M5uuD74rBStAVCuYTBcu+5T2R/gZxDyentiB5rQ8TMPS2nGJFYJ1565VtWTh0CIefnTIjZW/4D8xxwQgchnq87Sywh+54QAQtddHiAj+tB9+QpoVOaBTMTT/VSHHBfURkeBSghXvoOsya+cxon1VZWx9cVj7St7Y5kJvi3E8SIeen9hOmTzhx0DhcXIlTC6q2tUHaDFCFEbkbRG86r6wIDuE5mgqrXUOT4xjCqTUZThjIzxNKM/GsejHh7kf2eBZkQ+UHL"
+ "sig": "TheiZU68mXBCDlBTxlepVOjVNo7CTBrsikJldGKf9l+eQuoRRvM8HgYNt5rbha113G8SatP3g8pZ2KRMAJ1HSHwNTL4KXshlkxhMP/axUMesrW5TubO21wsaz1DIr5soEOe089FmkpExQlYmX2ZWbM3an2ZW+l/3MybKE3Y6IRNVFKUvMExjMMzMwGbergss9fyuxDTul94L0VgXQiysrv5bRJbVMaN8gyXbEZZ16ncMN8k0BZJ9rYMIWO4d9gJa8IQgYDNNJxuweqJsGEbXwjs3n6Bvv/0Dfi+3Tigwqw9FlQe+nv6EFv3XoRYhaeyQT+q4zGDJZTGuJsBt7mZ7e/9ASGGNUUFNMTWPromUgIwEPdTb8tdT5LDRNC3kVOt539bYWt0JLbIGeIZFbqLd+gld6+GRXoOJtL/hkgwDj2JLM5Xj5CHoDa7sjntpPqzA4WaA6cEEXiS4ZTlXJYZuCa6uYZjO6yKoYopDV7FvQ2ZJittPUMBYe3+VRuPfq/zQ"
 }
