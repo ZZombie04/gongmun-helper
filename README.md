@@ -2,7 +2,7 @@
 <h1 align="center">공문 도우미</h1>
 <p align="center">K-에듀파인 공문 작성과 PC 문서 업무를 함께 처리하는 Windows 프로그램</p>
 <p align="center">
-  <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.2-1f55b5" alt="버전 2.0.2"></a>
+  <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.3-1f55b5" alt="버전 2.0.3"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f55b5" alt="Windows 10, 11">
   <a href="사용설명서.pdf"><img src="https://img.shields.io/badge/manual-PDF-1f55b5" alt="사용설명서 PDF"></a>
 </p>
@@ -71,7 +71,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 
 ### 파일로 설치
 
-1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.2_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
+1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.3_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
 2. zip 파일의 **속성**에서 **차단 해제**를 선택하고 확인을 누릅니다. 항목이 없으면 건너뜁니다.
 3. 압축을 풀고 `설치.bat`을 실행합니다. **관리자 권한으로 실행**은 사용하지 않습니다.
 
@@ -172,7 +172,7 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 | 작업표시줄에 아이콘이 없음 | `설치.bat`을 다시 실행합니다. 백신이 차단했다면 정보 담당자와 상의하세요. |
 | 기안 창에 패널이 없음 | 기안 창을 다시 엽니다. 계속되면 아이콘 메뉴의 **문제 해결 → 연결 상태 확인**을 누릅니다. |
 | 프로그램 삭제 | 아이콘 메뉴의 **문제 해결 → 프로그램 삭제**, 또는 받은 폴더의 `제거.bat` |
-| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.2.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
+| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.3.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
 
 다른 증상은 [사용설명서](사용설명서.pdf) 14장에 있습니다. 해결되지 않으면 [Issues](https://github.com/ZZombie04/gongmun-helper/issues)에 남겨 주세요. 누구나 볼 수 있으므로 공문 내용과 개인정보는 적지 마세요.
 
@@ -181,7 +181,7 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 이 저장소에는 설치 파일과 설명만 있습니다. 원본 코드는 공개하지 않습니다.
 
 ```
-SHA-256  08cd635b8feba8afe3e7942b98b825d3ca6d20f1484e4b102b9178ed4fd68baa
+SHA-256  69ee994302a16b81b827ebd5e995fbfc893bb1b1e57837045dbf37c9e3ad64bc
 ```
 
 ## 저작권

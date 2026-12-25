@@ -1,10 +1,10 @@
 {
- "version": "2.0.2",
+ "version": "2.0.3",
  "released": "2026-12-25",
- "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.2/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.2_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "08cd635b8feba8afe3e7942b98b825d3ca6d20f1484e4b102b9178ed4fd68baa",
+ "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.3/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.3_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
+ "sha256": "69ee994302a16b81b827ebd5e995fbfc893bb1b1e57837045dbf37c9e3ad64bc",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "간편 작성 정확도와 이전 버전 정리 후 설치",
+ "notes": "간편 작성에서 긴 글이 느려지던 문제와 요일만 적은 변경 문장의 오류를 고쳤습니다",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "U4ZrpIQtb827NRCRi6f1dKWkgRRHyDrHi9UJXQGlU/zrAyBcgiAdkGixCH5HSecaxF6nYDpnC+Xuv5BkkChOjE9NVu+TvTvYcYzXNVyYjq3WVmFpcHU02p4m1ku25OVlDXQGV5aScq4xnbJBCMcgcCOGZiWol4rrPfdFWLp6xZ8pMdw1q6D1GmFo6ZgDveCTAArdfTm2CVOsen1FKVCSZ8hF8KfZqqkw1QG4AQzGUbIAkpCv+WD2/t6C9XbT2TxhJKnT6xWcisKavP94QJG54FH91B1nrH85lufwy/zlzPP9S5XVrMam39tt2z6g7f01Ggi2wQh44ZKPgIeZyW1/T1FAWT0hqtVYJpwWdH6kGg7jWN+5FUjUssHFFEVoKXCDxB0lQYxFaXnaQJzSjCM4QHn/eIOdUm3pQEz7UBATUsB1eg7ya0yqm/TUqKumeP5jxUtruZ+chuACtj+ov94m37rgmxbKs5AIu0VoDXAwhMJY7FubWnZ7pgQK2YBN1/0m"
+ "sig": "HLeGGaEX2kCsW3KriwWGxR9RBQJvosTO02zShw9mBFCZnFGt3tVA1K9Z0/xj8OCGjff/6fXoXoi/4UZ7ZfCK2gLGt4RLXL6y3ySBsda8vQXSdx9Hoy3zlaeroZHeoovIUTnrmBM2T24G0R4wllhV/CKdHqZ/SxGYIQf2zBvkoz2IPyr8TyLLPIBj4Vq4IXrYWVP/bvlbmSgexdWLiKC5qKA54KUO4KKBHy1rM1oqvMFHsvQnffq59Bh7B9M5uuD74rBStAVCuYTBcu+5T2R/gZxDyentiB5rQ8TMPS2nGJFYJ1565VtWTh0CIefnTIjZW/4D8xxwQgchnq87Sywh+54QAQtddHiAj+tB9+QpoVOaBTMTT/VSHHBfURkeBSghXvoOsya+cxon1VZWx9cVj7St7Y5kJvi3E8SIeen9hOmTzhx0DhcXIlTC6q2tUHaDFCFEbkbRG86r6wIDuE5mgqrXUOT4xjCqTUZThjIzxNKM/GsejHh7kf2eBZkQ+UHL"
 }
