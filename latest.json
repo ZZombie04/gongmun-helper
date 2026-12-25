@@ -1,10 +1,10 @@
 {
- "version": "2.0.1",
+ "version": "2.0.2",
  "released": "2026-12-25",
- "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.1/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.1_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "9cf1fc1ef17f5a72eaa3650df8eb70a75d67fe80c357dfaf554163cf5b580190",
+ "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.2/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.2_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
+ "sha256": "0a581599079baa4ebca366fa5a03636a71fe8e8c4cd11dcb6c0790f0d8b6e52d",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "수신자를 지정하면 자동발송과 관인 확인까지 이어서 선택하고, K-에듀파인 팝업도 함께 닫습니다. 창이 느려지거나 멈추던 문제를 고쳤습니다.",
+ "notes": "바로 처리, 간편 작성의 문장 이해 개선",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "Ws0F8BJCm0MYA1wW6pG45IHhW4VVzbmRWBRPOonMOzxpDXcwtJ502qV5UYP/f766A6+YGa1TOw6DhC2SY667RYtoFnoEofE9Ta64st+LPTRta4hFFapo+brZaNZM2sO/HLoUQFAg0xRT6v/ddZjCrvDkbISCaJvN7HcER/1J9jZRHPuzZXH8wvW2Q7ZIy7ArLvDgiAmTCwzywr4HxZJ4N4zWfthItdoUSm/HYulLrZRLC37nvLJc3Ktch2xRkl7e9Xd0skjpG+JuZ2ZDRlfrHBeR3bVbdq47Mk8wyn8xTgp8US7Coc3xYrCCcaupCG4i52NiVwhKtLo1/skUL1y8X8KM3Z3R/nExGVbKZdTn5+kpJlx+V9BXUfE2H32q7DItF7T2YRtPoUz/8//EIcVeqEHmK2+CIIxPGsYr9aF0VWAqB7SkDWeP573+53wMv9xhJzLjcJq2E1y8qTPwGAJq864OQZCUA2dDy2YvXcSV8CFSpFJbwU4PDdARdvRfltVR"
+ "sig": "WMUTgdeKePYJoMdLPmbCk0V5WnNIcTobxSSmOvTDukkb/anDmljmzVEvFENw7lueBXPD8WbI3Kb/FiQcbRMx2wDl/w2d5sZU4sxX8twzTXPfnRB+JWhGWS0yLLaggtViPeYsoR4IumfjM98n7zS+mfcJVxVnWF8SDjELjjrhuctvuUQoVqcJxl+24sDUgh1P/A6m8USaJAS6XA44dQHes+ypp0bJb89abphV4nlSIL3TVL0EzNlHRzhesjv/gXeY8Xg7Sw5iozHSoBite6kIih86ibP9675SLuKVuV2NAJS/4JTEkSgJ6T3qnnYXSukJ2n2oPXIgUPCMVnam+eksw5Qv9qw71RTcJ0wN1YlTPccr6IyXEpMP5Krg9UQ2NmkwlDrmWdXl1EDyNNXQsPKzeS39Ts9RnhfxlK5ZDdtqtAkSqg2QCS6bFQvTdjpbm08v4yW1zwkzk7ZTDvfv/udfCj+C4s/fEUZRodgwp1UQedBi7CqRcgR5a2bqbBQhH2pj"
 }
