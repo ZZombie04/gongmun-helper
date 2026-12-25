@@ -2,7 +2,7 @@
 <h1 align="center">공문 도우미</h1>
 <p align="center">K-에듀파인 공문 작성과 PC 문서 업무를 함께 처리하는 Windows 프로그램</p>
 <p align="center">
-  <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.0-1f55b5" alt="버전 2.0.0"></a>
+  <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.1-1f55b5" alt="버전 2.0.1"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f55b5" alt="Windows 10, 11">
   <a href="사용설명서.pdf"><img src="https://img.shields.io/badge/manual-PDF-1f55b5" alt="사용설명서 PDF"></a>
 </p>
@@ -71,7 +71,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 
 ### 파일로 설치
 
-1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.0_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
+1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.1_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
 2. zip 파일의 **속성**에서 **차단 해제**를 선택하고 확인을 누릅니다. 항목이 없으면 건너뜁니다.
 3. 압축을 풀고 `설치.bat`을 실행합니다. **관리자 권한으로 실행**은 사용하지 않습니다.
 
@@ -96,6 +96,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 | 점검 | 맞춤법, 날짜와 요일, 금액, 붙임 표기, 항목 기호를 확인합니다. |
 | 정돈 | 글꼴, 글자 크기, 줄 간격을 정해 둔 값으로 한 번에 맞춥니다. |
 | 수신자 | 학교 이름을 붙여넣으면 수신자를 찾아 추가합니다. 자주 쓰는 수신자는 그룹으로 저장합니다. |
+| 자동발송 | 설정에서 켜면 수신자를 지정할 때 K-에듀파인의 자동발송을 선택합니다. 관인이 하나이면 관인 선택까지 마치고, 여러 개이면 직접 고릅니다. |
 | 공문 찾기 | 기안한 문서와 접수한 문서를 검색하고, 창을 열지 않고 본문과 첨부파일을 확인합니다. |
 | 결재 보조 | 결재하거나 접수할 공문에서 확인할 점을 표시합니다. |
 
@@ -132,7 +133,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 
 ### 선택 기능
 
-- **자동 로그인**: 업무포털과 브리티 메신저의 인증서 로그인, 업무포털 팝업 닫기. 기본값은 꺼짐입니다.
+- **자동 로그인**: 업무포털과 브리티 메신저의 인증서 로그인, 업무포털과 K-에듀파인의 팝업 닫기. 기본값은 꺼짐입니다.
 - **브라우저 확장**: 데이터취합 제출기관 추가, 장바구니 품의. Edge와 Chrome을 지원합니다.
 - **소속 교육청**: 기본값은 경기도교육청이며 환경설정에서 바꿀 수 있습니다.
 
@@ -169,7 +170,7 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 | 작업표시줄에 아이콘이 없음 | `설치.bat`을 다시 실행합니다. 백신이 차단했다면 정보 담당자와 상의하세요. |
 | 기안 창에 패널이 없음 | 기안 창을 다시 엽니다. 계속되면 아이콘 메뉴의 **문제 해결 → 연결 상태 확인**을 누릅니다. |
 | 프로그램 삭제 | 아이콘 메뉴의 **문제 해결 → 프로그램 삭제**, 또는 받은 폴더의 `제거.bat` |
-| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.0.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
+| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.1.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
 
 다른 증상은 [사용설명서](사용설명서.pdf) 14장에 있습니다. 해결되지 않으면 [Issues](https://github.com/ZZombie04/gongmun-helper/issues)에 남겨 주세요. 누구나 볼 수 있으므로 공문 내용과 개인정보는 적지 마세요.
 
@@ -178,7 +179,7 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 이 저장소에는 설치 파일과 설명만 있습니다. 원본 코드는 공개하지 않습니다.
 
 ```
-SHA-256  79214da18dc62e57e24383908132009538a216fa498f7481f3c08ec3568fc4a0
+SHA-256  9cf1fc1ef17f5a72eaa3650df8eb70a75d67fe80c357dfaf554163cf5b580190
 ```
 
 ## 저작권
