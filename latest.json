@@ -1,10 +1,10 @@
 {
- "version": "2.0.3",
- "released": "2026-12-25",
- "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.3/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.3_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
- "sha256": "7859b36815809c178572bffcec9102b516dae46d151f5017c808fcd2d8be02fa",
+ "version": "2.0.4",
+ "released": "2026-12-28",
+ "zip": "https://raw.githubusercontent.com/ZZombie04/gongmun-helper/v2.0.4/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.4_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip",
+ "sha256": "39bb0e0f739ef6196aa662094dc6f1d6851bcb8364f7b33c6f874152f23f3407",
  "page": "https://github.com/ZZombie04/gongmun-helper#readme",
- "notes": "공문표시제를 넣은 뒤 새 글을 넣어도 학교실행표가 남고, 표 위에 빈 줄 두 개가 들어갑니다. 긴 글이 느려지던 문제도 고쳤습니다",
+ "notes": "접수할 공문에서 출장과 행사 날짜, 제출기한을 찾아 캘린더에 추가합니다. 공문 일부 복사와 표째 복사, 원문 열기, 수신자 그룹 수정도 개선했습니다",
  "sigAlg": "RSA-3072 PKCS1-v1_5 SHA-256",
- "sig": "TheiZU68mXBCDlBTxlepVOjVNo7CTBrsikJldGKf9l+eQuoRRvM8HgYNt5rbha113G8SatP3g8pZ2KRMAJ1HSHwNTL4KXshlkxhMP/axUMesrW5TubO21wsaz1DIr5soEOe089FmkpExQlYmX2ZWbM3an2ZW+l/3MybKE3Y6IRNVFKUvMExjMMzMwGbergss9fyuxDTul94L0VgXQiysrv5bRJbVMaN8gyXbEZZ16ncMN8k0BZJ9rYMIWO4d9gJa8IQgYDNNJxuweqJsGEbXwjs3n6Bvv/0Dfi+3Tigwqw9FlQe+nv6EFv3XoRYhaeyQT+q4zGDJZTGuJsBt7mZ7e/9ASGGNUUFNMTWPromUgIwEPdTb8tdT5LDRNC3kVOt539bYWt0JLbIGeIZFbqLd+gld6+GRXoOJtL/hkgwDj2JLM5Xj5CHoDa7sjntpPqzA4WaA6cEEXiS4ZTlXJYZuCa6uYZjO6yKoYopDV7FvQ2ZJittPUMBYe3+VRuPfq/zQ"
+ "sig": "kJK9dOCNDVcx8mEjZLe6t8dZ4xGhoHtIjNz6yznjyvv5YzE6LnNeSdhWrPmaUkggfXquqK5aq1oLithDdM/gpKHNAakOMh4y6bE6FV5Z5IdjLzqARNEHehBrmvb2TO6FtiS8ZGJ7fIMCeyqrkUyPWrOHN2ClIu4t1HYv3lTTxZWoMNxOT2EDdO0fnfRh+JG68snchFNvcyzwNYSSzVKQF9pc1aKxBlTLP9Qs0CsYz/4szPJ7tReKHCd+MIM8NJfMDwmJ7fSK8yRNiN8D4K+fS95lBq9X33O8ZQWeQ3T1/sUkD8NCLIfuvSkuRQTSDlizmfWCkgcM7CSsXWNXI/B9qwz7etdPSSaPH2+pN4FH6C9X7RIYb2kmAG2+2UZyFf82rADNcBN01TrzGOIZOBjuS62Bol+LH/hddGZUQMYHt+jGmSS/lCwySuzmMY81YrfLWkZCccF9A/ImVvznuH+O1yNs1MlHhYiCE090RbsSsWl+9z/g/yfbV0S9Z6l+pdv2"
 }
