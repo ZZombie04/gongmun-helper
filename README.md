@@ -2,7 +2,7 @@
 <h1 align="center">공문 도우미</h1>
 <p align="center">K-에듀파인 공문 작성과 PC 문서 업무를 함께 처리하는 Windows 프로그램</p>
 <p align="center">
-  <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.4-1f55b5" alt="버전 2.0.4"></a>
+  <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.5-1f55b5" alt="버전 2.0.5"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f55b5" alt="Windows 10, 11">
   <a href="사용설명서.pdf"><img src="https://img.shields.io/badge/manual-PDF-1f55b5" alt="사용설명서 PDF"></a>
 </p>
@@ -16,9 +16,9 @@
   <a href="사용설명서.pdf">사용설명서</a>
 </p>
 
-<p align="center"><img src="images/due.png" width="860" alt="접수한 공문의 제출기한을 달력으로 보여 주는 도우미 창"></p>
+<p align="center"><img src="images/home.png" width="860" alt="할 일을 적는 칸과 다가오는 일정, 모든 기능이 있는 도우미 창의 홈 화면"></p>
 
-공문 도우미는 K-에듀파인 문서 창에 붙는 **패널**과 PC에서 따로 여는 **도우미 창**으로 구성됩니다. 패널에서는 공문을 쓰고 점검하고 수신자를 넣습니다. 도우미 창에서는 할 일을 한 줄로 적어 처리하고, 제출기한을 관리하고, 문서를 검색, 변환, 취합합니다.
+공문 도우미는 K-에듀파인 문서 창에 붙는 **패널**과 PC에서 따로 여는 **도우미 창**으로 구성됩니다. 패널에서는 공문을 쓰고 점검하고 수신자를 넣습니다. 도우미 창에서는 할 일을 한 줄로 적어 처리하고, 제출기한을 관리하고, 문서를 검색, 변환, 취합하고, GOE 메신저 기록을 보관합니다.
 
 문서는 모두 PC 안에서 처리합니다. 외부 서버나 AI 서비스를 사용하지 않습니다.
 
@@ -35,25 +35,25 @@
 
 | 시작 | 장&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 |
 | ---: | :--- | :--- |
-| 0:46 | [설치하기](https://zzombie04.github.io/gongmun-helper/#setup) | 설치 방법 두 가지 · 명령으로 설치하기 · 파일로 설치하기 · 설치 확인하기 |
-| 2:25 | [화면 익히기](https://zzombie04.github.io/gongmun-helper/#look) | 공문도우미 탭 · 옮기기, 투명도 · 창마다 다른 모습 · 도우미 창 |
-| 3:52 | [공문 쓰기](https://zzombie04.github.io/gongmun-helper/#write) | 간편 작성 · 알아듣는 말 · 공문 서식 383종 · 초안 다듬기 · 본문에 넣기 |
-| 6:45 | [점검하고 정돈하기](https://zzombie04.github.io/gongmun-helper/#check) | 점검하기 · 하나씩 고치기 · 점검하는 내용 · 공문 정돈하기 |
-| 8:52 | [공개여부와 공문표시제](https://zzombie04.github.io/gongmun-helper/#open2) | 공개여부 추천 · 공문표시제 넣기 |
-| 10:13 | [결재선과 수신자](https://zzombie04.github.io/gongmun-helper/#send) | 결재선, 자동발송 · 수신자 넣기 · 학교 이름 적는 법 · 수신자 그룹 |
-| 12:29 | [공문 찾기와 결재 확인](https://zzombie04.github.io/gongmun-helper/#find) | 지난 공문 찾기 · 공문 읽고 새로 쓰기 · 결재할 공문 확인 |
-| 14:03 | [제출기한 관리](https://zzombie04.github.io/gongmun-helper/#due) | 제출기한 달력 · 공문에서 일정 찾기 · 시작 날짜 정하기 · 학교 제출, 도교육청 제출 · 찾은 일정 확인하기 · 기한을 찾는 기준 · 일정 고치기, 알림 · 휴대전화 캘린더 연동 |
-| 19:11 | [문서 검색과 작성](https://zzombie04.github.io/gongmun-helper/#search) | 검색 준비 · 문서 검색 · 기억나는 대로 찾기 · 공문 서식 409종 · 문서 일괄 작성 |
-| 21:43 | [파일 다루기](https://zzombie04.github.io/gongmun-helper/#files) | 파일 변환 · 용량 줄이기 · PDF 편집 · 압축 · 이름 변경, 사진대지 |
-| 23:55 | [자료 정리와 계산](https://zzombie04.github.io/gongmun-helper/#data) | 자료 취합 · 취합 방식 · 명단 대조 · 문서 비교 · 개인정보 가리기 · 날짜, 강사료, 산출내역 · 생활기록부 점검 |
-| 27:02 | [자동 로그인과 설정](https://zzombie04.github.io/gongmun-helper/#login) | 화면 보호기 암호 먼저 · 자동 로그인 켜기 · 자동으로 로그인하기 · 아이콘 메뉴 · 소속, 업데이트, 설정 |
-| 29:48 | [브라우저 확장](https://zzombie04.github.io/gongmun-helper/#ext) | 확장 추가하기 · 제출기관 추가 · 장바구니 품의 |
-| 31:22 | [문제가 생겼을 때](https://zzombie04.github.io/gongmun-helper/#help) | 이럴 때는 이렇게 |
-| 32:14 | [개인정보와 보안](https://zzombie04.github.io/gongmun-helper/#end) | 자료를 다루는 방법 · 프로그램 삭제 · 마치는 말 |
+| 0:49 | [설치하기](https://zzombie04.github.io/gongmun-helper/#setup) | 설치 방법 두 가지 · 명령으로 설치하기 · 파일로 설치하기 · 설치 확인하기 |
+| 2:27 | [화면 익히기](https://zzombie04.github.io/gongmun-helper/#look) | 공문도우미 탭 · 옮기기, 투명도 · 창마다 다른 모습 · 도우미 창 |
+| 3:55 | [공문 쓰기](https://zzombie04.github.io/gongmun-helper/#write) | 간편 작성 · 알아듣는 말 · 공문 서식 383종 · 초안 다듬기 · 본문에 넣기 |
+| 6:48 | [점검하고 정돈하기](https://zzombie04.github.io/gongmun-helper/#check) | 점검하기 · 하나씩 고치기 · 점검하는 내용 · 공문 정돈하기 |
+| 8:54 | [공개여부와 공문표시제](https://zzombie04.github.io/gongmun-helper/#open2) | 공개여부 추천 · 공문표시제 넣기 |
+| 10:15 | [결재선과 수신자](https://zzombie04.github.io/gongmun-helper/#send) | 결재선, 자동발송 · 수신자 넣기 · 학교 이름 적는 법 · 수신자 그룹 |
+| 12:32 | [공문 찾기와 결재 확인](https://zzombie04.github.io/gongmun-helper/#find) | 지난 공문 찾기 · 공문 읽고 새로 쓰기 · 결재할 공문 확인 |
+| 14:05 | [제출기한 관리](https://zzombie04.github.io/gongmun-helper/#due) | 제출기한 달력 · 공문에서 일정 찾기 · 시작 날짜 정하기 · 학교 제출, 도교육청 제출 · 찾은 일정 확인하기 · 기한을 찾는 기준 · 일정 고치기, 알림 · 휴대전화 캘린더 연동 |
+| 19:14 | [문서 검색과 작성](https://zzombie04.github.io/gongmun-helper/#search) | 검색 준비 · 문서 검색 · 기억나는 대로 찾기 · 공문 서식 409종 · 문서 일괄 작성 |
+| 21:45 | [파일 다루기](https://zzombie04.github.io/gongmun-helper/#files) | 파일 변환 · 용량 줄이기 · PDF 편집 · 압축 · 이름 변경, 사진대지 |
+| 23:58 | [자료 정리와 계산](https://zzombie04.github.io/gongmun-helper/#data) | 자료 취합 · 취합 방식 · 명단 대조 · 문서 비교 · 개인정보 가리기 · 날짜, 강사료, 산출내역 · 생활기록부 점검 |
+| 27:04 | [자동 로그인과 설정](https://zzombie04.github.io/gongmun-helper/#login) | 화면 보호기 암호 먼저 · 자동 로그인 켜기 · 자동으로 로그인하기 · GOE 메신저 기록 · 아이콘 메뉴 · 소속, 업데이트, 설정 |
+| 30:06 | [브라우저 확장](https://zzombie04.github.io/gongmun-helper/#ext) | 확장 추가하기 · 제출기관 추가 · 장바구니 품의 |
+| 31:40 | [문제가 생겼을 때](https://zzombie04.github.io/gongmun-helper/#help) | 이럴 때는 이렇게 |
+| 32:32 | [개인정보와 보안](https://zzombie04.github.io/gongmun-helper/#end) | 자료를 다루는 방법 · 프로그램 삭제 · 마치는 말 |
 
 </details>
 
-영상은 2.0.1을 기준으로 만들었으며 그 뒤에 추가된 기능은 [사용설명서](사용설명서.pdf)에 있습니다. 영상의 화면은 설명을 위해 다시 그린 것입니다. 학교, 사람, 전화번호, 공문 내용은 모두 예시입니다.
+영상은 2.0.5를 기준으로 만들었습니다. 영상의 화면은 설명을 위해 다시 그린 것입니다. 학교, 사람, 전화번호, 공문 내용은 모두 예시입니다.
 
 ## 설치
 
@@ -71,7 +71,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 
 ### 파일로 설치
 
-1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.4_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
+1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.5_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
 2. zip 파일의 **속성**에서 **차단 해제**를 선택하고 확인을 누릅니다. 항목이 없으면 건너뜁니다.
 3. 압축을 풀고 `설치.bat`을 실행합니다. **관리자 권한으로 실행**은 사용하지 않습니다.
 
@@ -112,7 +112,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 
 | 기능 | 설명 |
 | --- | --- |
-| 바로 처리 | 할 일을 한 줄로 적으면 공문 초안, 날짜와 강사료 계산, 표기법, 서식 찾기, 기한 등록으로 이어집니다. 받은 공문을 붙여넣으면 제출기한과 할 일을 정리합니다. |
+| 홈 | 할 일을 한 줄로 적으면 공문 초안, 날짜와 강사료 계산, 표기법, 서식 찾기, 기한 등록으로 이어집니다. 받은 공문을 붙여넣으면 제출기한과 할 일을 정리합니다. |
 | 제출기한 | 접수하거나 기안한 공문에서 기한과 출장, 행사 날짜를 찾아 캘린더에 추가할지 묻고, 등록한 일정은 미리 알립니다. 구글, 아이클라우드, 네이버 캘린더로 보낼 수 있습니다. |
 | 문서 검색 | PC에 있는 한글, 워드, 엑셀, PDF 문서를 파일 이름과 내용으로 찾습니다. 기간과 확장자로 좁힐 수 있습니다. |
 | 파일 변환 | 한글, 오피스, PDF, 이미지, 동영상 등의 형식을 바꿉니다. |
@@ -120,6 +120,16 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 | 자료 취합 | 여러 기관이 낸 엑셀 파일을 하나로 합치고 미제출, 중복 제출, 빈칸을 표시합니다. |
 | 문서 작업 | 문서 일괄 작성, 문서 비교, 명단 대조, 사진대지, 개인정보 가리기 |
 | 계산 | 날짜, 강사료, 산출내역 계산과 생활기록부 점검 |
+| GOE 메신저 | 쪽지, 대화, 파일을 PC에 자동으로 보관하고, 브리티 메신저 안에서 검색하고 엽니다. |
+
+### GOE 메신저 기록 보관
+
+<p align="center"><img src="images/goe.png" width="860" alt="보관한 쪽지와 대화를 검색하고 여는 화면"></p>
+
+- [백업 시작]을 누르면 받은 쪽지, 보낸 쪽지, 대화, 내려받은 파일을 PC에 보관하고, 이후 새 기록은 자동으로 더합니다.
+- 브리티 메신저 업무공간에 웹사이트 탭으로 추가하면 브리티 안에서 GOE 메신저처럼 봅니다. 사람, 내용, 파일 이름으로 검색하고 첨부파일을 열 수 있습니다.
+- 암호를 건 파일 하나로 내보내 다른 PC에서 불러올 수 있습니다.
+- GOE 메신저에서 내려받지 않은 첨부파일은 서버에만 있어 보관되지 않습니다. GOE 메신저가 종료되기 전에 필요한 파일을 내려받으세요.
 
 ### 공문에서 일정 찾기
 
@@ -146,10 +156,11 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 ## 동작 방식
 
 - **패널**: 작업표시줄에서 실행 중인 프로그램이 K-에듀파인 문서 창을 찾아 패널을 붙입니다. K-에듀파인 프로그램 파일은 변경하지 않습니다.
-- **작성과 바로 처리**: 정해진 규칙과 PC 안에서만 동작하는 작은 문장 이해 모델(약 2MB)로 공문 종류, 장소, 대상을 읽고, 저장된 서식으로 문장을 만듭니다. 입력한 내용을 인터넷으로 보내지 않습니다.
+- **작성과 할 일 처리**: 정해진 규칙과 PC 안에서만 동작하는 작은 문장 이해 모델(약 2MB)로 공문 종류, 장소, 대상을 읽고, 저장된 서식으로 문장을 만듭니다. 입력한 내용을 인터넷으로 보내지 않습니다.
 - **점검**: 정해진 규칙과 PC에 저장된 자료로 처리합니다.
 - **일정 찾기**: 정해진 규칙과 PC 안에서만 동작하는 작은 판별기로 날짜 앞뒤의 문장을 읽습니다. 공문을 인터넷으로 보내지 않습니다.
 - **문서 검색**: 처음에 파일 목록을 만들고, 이후에는 추가되거나 바뀐 파일만 반영합니다.
+- **GOE 메신저 보관함**: GOE 메신저가 PC에 저장한 기록을 읽기만 해서 별도 폴더에 복사합니다. 열람 화면은 이 PC(127.0.0.1)에서만 열리고, 추측할 수 없는 주소를 아는 창에서만 보입니다. 연결할 때 이 PC에서만 쓰는 인증서를 사용자 계정에 등록합니다.
 - **업데이트**: 새 버전이 있으면 알리고, 설치하지 않으면 PC를 사용하지 않는 동안 설치합니다. 제작자의 전자서명(RSA-3072)과 SHA-256 값이 모두 맞는 파일만 설치합니다. 자동 업데이트는 환경설정에서 끌 수 있습니다.
 
 ## 개인정보와 보안
@@ -158,6 +169,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 | --- | --- |
 | 공문, 첨부파일, 명단 | PC 안에서 처리하고 인터넷으로 보내지 않습니다. |
 | 문서 검색 목록 | 문서의 이름과 내용을 PC에 저장합니다. 언제든지 삭제할 수 있습니다. |
+| GOE 메신저 기록 | PC의 `%LOCALAPPDATA%\GongmunGoe`에만 저장합니다. 브리티 메신저나 인터넷으로 보내지 않습니다. 프로그램을 삭제해도 남습니다. |
 | 인증서 암호, 캘린더 연결 정보 | Windows 암호화 기능(DPAPI)으로 저장합니다. 저장한 PC의 같은 계정에서만 풀 수 있습니다. |
 | 캘린더 연동 | 직접 연결한 경우에만 일정 정보(제목, 날짜, 장소, 알림 등)를 보냅니다. 자세한 항목은 [개인정보 안내](PRIVACY.md)에 있습니다. |
 | 업데이트 확인 | 이 저장소의 `latest.json`을 읽습니다. 문서나 사용자 정보는 보내지 않습니다. |
@@ -172,17 +184,21 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 | 작업표시줄에 아이콘이 없음 | `설치.bat`을 다시 실행합니다. 백신이 차단했다면 정보 담당자와 상의하세요. |
 | 기안 창에 패널이 없음 | 기안 창을 다시 엽니다. 계속되면 아이콘 메뉴의 **문제 해결 → 연결 상태 확인**을 누릅니다. |
 | 프로그램 삭제 | 아이콘 메뉴의 **문제 해결 → 프로그램 삭제**, 또는 받은 폴더의 `제거.bat` |
-| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.4.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
+| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.5.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
 
-다른 증상은 [사용설명서](사용설명서.pdf) 14장에 있습니다. 해결되지 않으면 [Issues](https://github.com/ZZombie04/gongmun-helper/issues)에 남겨 주세요. 누구나 볼 수 있으므로 공문 내용과 개인정보는 적지 마세요.
+다른 증상은 [사용설명서](사용설명서.pdf) 15장에 있습니다. 해결되지 않으면 [Issues](https://github.com/ZZombie04/gongmun-helper/issues)에 남겨 주세요. 누구나 볼 수 있으므로 공문 내용과 개인정보는 적지 마세요.
 
 ## 배포 파일
 
 이 저장소에는 설치 파일과 설명만 있습니다. 원본 코드는 공개하지 않습니다.
 
 ```
-SHA-256  39bb0e0f739ef6196aa662094dc6f1d6851bcb8364f7b33c6f874152f23f3407
+SHA-256  49f535f16a3ee958f95553bd09de058cc3d98b6d9c9b6674e94b91e2b2fb3b84
 ```
+
+## 사용한 글꼴
+
+도우미 창은 [Pretendard](https://github.com/orioncactus/pretendard)(Copyright © 2022 Kil Hyung-jin, SIL Open Font License 1.1)에서 쓰는 글자만 남긴 글꼴을 사용합니다. 이용 조건은 설치 폴더의 `data/font-license.txt`에 있습니다.
 
 ## 저작권
 
