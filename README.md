@@ -1,5 +1,5 @@
-<p align="center"><img src="images/logo.png" width="96" alt="공문 도우미"></p>
-<h1 align="center">공문 도우미</h1>
+<p align="center"><img src="images/logo.png" width="96" alt="공문이음"></p>
+<h1 align="center">공문이음</h1>
 <p align="center">K-에듀파인 공문 작성과 PC 문서 업무를 함께 처리하는 Windows 프로그램</p>
 <p align="center">
   <a href="#설치"><img src="https://img.shields.io/badge/version-2.0.5-1f55b5" alt="버전 2.0.5"></a>
@@ -7,7 +7,8 @@
   <a href="사용설명서.pdf"><img src="https://img.shields.io/badge/manual-PDF-1f55b5" alt="사용설명서 PDF"></a>
 </p>
 <p align="center">
-  <a href="#사용설명-영상">사용설명 영상</a> ·
+  <a href="https://gongmun.rason.life/">홈페이지</a> ·
+  <a href="#소개-영상">소개 영상</a> ·
   <a href="#설치">설치</a> ·
   <a href="#기능">기능</a> ·
   <a href="#동작-방식">동작 방식</a> ·
@@ -18,42 +19,17 @@
 
 <p align="center"><img src="images/home.png" width="860" alt="할 일을 적는 칸과 다가오는 일정, 모든 기능이 있는 도우미 창의 홈 화면"></p>
 
-공문 도우미는 K-에듀파인 문서 창에 붙는 **패널**과 PC에서 따로 여는 **도우미 창**으로 구성됩니다. 패널에서는 공문을 쓰고 점검하고 수신자를 넣습니다. 도우미 창에서는 할 일을 한 줄로 적어 처리하고, 제출기한을 관리하고, 문서를 검색, 변환, 취합하고, GOE 메신저 기록을 보관합니다.
+공문이음은 K-에듀파인 문서 창에 붙는 **패널**과 PC에서 따로 여는 **도우미 창**으로 구성됩니다. 패널에서는 공문을 쓰고 점검하고 수신자를 넣습니다. 도우미 창에서는 할 일을 한 줄로 적어 처리하고, 제출기한을 관리하고, 문서를 검색, 변환, 취합하고, GOE 메신저 기록을 보관합니다.
 
 문서는 모두 PC 안에서 처리합니다. 외부 서버나 AI 서비스를 사용하지 않습니다.
 
-## 사용설명 영상
+## 소개 영상
 
-<p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><img src="images/film.webp" width="860" alt="공문 도우미 사용설명 영상 미리 보기"></a></p>
+<p align="center"><a href="https://gongmun.rason.life/"><img src="https://gongmun.rason.life/film/poster.jpg" width="860" alt="공문이음 소개 영상"></a></p>
 
-<p align="center"><a href="https://zzombie04.github.io/gongmun-helper/"><b>설명 페이지에서 보기</b></a> · 동영상(mp4) <a href="https://zzombie04.github.io/gongmun-helper/gongmun-helper-guide-1.mp4">1부 설치~제출기한</a>, <a href="https://zzombie04.github.io/gongmun-helper/gongmun-helper-guide-2.mp4">2부 문서 검색~보안</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
+<p align="center"><a href="https://gongmun.rason.life/"><b>홈페이지</b></a> · <a href="https://gongmun.rason.life/film/gongmun-ieum.mp4">소개 영상(mp4)</a> · <a href="https://gongmun.rason.life/privacy/">개인정보처리방침</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
 
-설치부터 문제 해결까지 모든 기능을 화면과 음성으로 설명합니다. 전체 길이는 33분이고, 설명 페이지에서는 필요한 기능만 골라 볼 수 있습니다. 자막이 있어 소리 없이 봐도 됩니다.
-
-<details>
-<summary>차례</summary>
-
-| 시작 | 장&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 내용 |
-| ---: | :--- | :--- |
-| 0:49 | [설치하기](https://zzombie04.github.io/gongmun-helper/#setup) | 설치 방법 두 가지 · 명령으로 설치하기 · 파일로 설치하기 · 설치 확인하기 |
-| 2:27 | [화면 익히기](https://zzombie04.github.io/gongmun-helper/#look) | 공문도우미 탭 · 옮기기, 투명도 · 창마다 다른 모습 · 도우미 창 |
-| 3:55 | [공문 쓰기](https://zzombie04.github.io/gongmun-helper/#write) | 간편 작성 · 알아듣는 말 · 공문 서식 383종 · 초안 다듬기 · 본문에 넣기 |
-| 6:48 | [점검하고 정돈하기](https://zzombie04.github.io/gongmun-helper/#check) | 점검하기 · 하나씩 고치기 · 점검하는 내용 · 공문 정돈하기 |
-| 8:54 | [공개여부와 공문표시제](https://zzombie04.github.io/gongmun-helper/#open2) | 공개여부 추천 · 공문표시제 넣기 |
-| 10:15 | [결재선과 수신자](https://zzombie04.github.io/gongmun-helper/#send) | 결재선, 자동발송 · 수신자 넣기 · 학교 이름 적는 법 · 수신자 그룹 |
-| 12:32 | [공문 찾기와 결재 확인](https://zzombie04.github.io/gongmun-helper/#find) | 지난 공문 찾기 · 공문 읽고 새로 쓰기 · 결재할 공문 확인 |
-| 14:05 | [제출기한 관리](https://zzombie04.github.io/gongmun-helper/#due) | 제출기한 달력 · 공문에서 일정 찾기 · 시작 날짜 정하기 · 학교 제출, 도교육청 제출 · 찾은 일정 확인하기 · 기한을 찾는 기준 · 일정 고치기, 알림 · 휴대전화 캘린더 연동 |
-| 19:14 | [문서 검색과 작성](https://zzombie04.github.io/gongmun-helper/#search) | 검색 준비 · 문서 검색 · 기억나는 대로 찾기 · 공문 서식 409종 · 문서 일괄 작성 |
-| 21:45 | [파일 다루기](https://zzombie04.github.io/gongmun-helper/#files) | 파일 변환 · 용량 줄이기 · PDF 편집 · 압축 · 이름 변경, 사진대지 |
-| 23:58 | [자료 정리와 계산](https://zzombie04.github.io/gongmun-helper/#data) | 자료 취합 · 취합 방식 · 명단 대조 · 문서 비교 · 개인정보 가리기 · 날짜, 강사료, 산출내역 · 생활기록부 점검 |
-| 27:04 | [자동 로그인과 설정](https://zzombie04.github.io/gongmun-helper/#login) | 화면 보호기 암호 먼저 · 자동 로그인 켜기 · 자동으로 로그인하기 · GOE 메신저 기록 · 아이콘 메뉴 · 소속, 업데이트, 설정 |
-| 30:06 | [브라우저 확장](https://zzombie04.github.io/gongmun-helper/#ext) | 확장 추가하기 · 제출기관 추가 · 장바구니 품의 |
-| 31:40 | [문제가 생겼을 때](https://zzombie04.github.io/gongmun-helper/#help) | 이럴 때는 이렇게 |
-| 32:32 | [개인정보와 보안](https://zzombie04.github.io/gongmun-helper/#end) | 자료를 다루는 방법 · 프로그램 삭제 · 마치는 말 |
-
-</details>
-
-영상은 2.0.5를 기준으로 만들었습니다. 영상의 화면은 설명을 위해 다시 그린 것입니다. 학교, 사람, 전화번호, 공문 내용은 모두 예시입니다.
+홈페이지와 영상의 화면은 다음 버전인 2.1.0입니다. 지금 내려받는 버전은 2.0.5이며 프로그램 안에서는 이전 이름인 ‘공문 도우미’로 표시됩니다.
 
 ## 설치
 
@@ -64,14 +40,14 @@ Windows 10 이상에서 동작하며 관리자 권한이 필요하지 않습니�
 <kbd>Win</kbd>+<kbd>R</kbd>을 누르고 아래 명령을 붙여넣어 실행합니다.
 
 ```powershell
-powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/ZZombie04/gongmun-helper/main/install-online.ps1 | iex"
+powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/ZZombie04/gongmun-ieum/main/install-online.ps1 | iex"
 ```
 
 설치 파일을 내려받아 SHA-256 값을 대조한 뒤 설치합니다. 기관 통신망에서 GitHub 접속이 막혀 있으면 설치 파일을 따로 받아 아래 방법으로 설치하세요.
 
 ### 파일로 설치
 
-1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.5_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
+1. [**설치 파일(zip)**](https://github.com/ZZombie04/gongmun-ieum/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%84%A4%EC%B9%98_v2.0.5_%EC%86%8D%EC%84%B1%EC%97%90%EC%84%9C_%EC%B0%A8%EB%8B%A8%ED%95%B4%EC%A0%9C_%ED%9B%84_%EC%95%95%EC%B6%95%ED%92%80%EA%B8%B0.zip)을 받습니다.
 2. zip 파일의 **속성**에서 **차단 해제**를 선택하고 확인을 누릅니다. 항목이 없으면 건너뜁니다.
 3. 압축을 풀고 `설치.bat`을 실행합니다. **관리자 권한으로 실행**은 사용하지 않습니다.
 
@@ -171,7 +147,7 @@ powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls
 | 문서 검색 목록 | 문서의 이름과 내용을 PC에 저장합니다. 언제든지 삭제할 수 있습니다. |
 | GOE 메신저 기록 | PC의 `%LOCALAPPDATA%\GongmunGoe`에만 저장합니다. 브리티 메신저나 인터넷으로 보내지 않습니다. 프로그램을 삭제해도 남습니다. |
 | 인증서 암호, 캘린더 연결 정보 | Windows 암호화 기능(DPAPI)으로 저장합니다. 저장한 PC의 같은 계정에서만 풀 수 있습니다. |
-| 캘린더 연동 | 직접 연결한 경우에만 일정 정보(제목, 날짜, 장소, 알림 등)를 보냅니다. 자세한 항목은 [개인정보 안내](PRIVACY.md)에 있습니다. |
+| 캘린더 연동 | 직접 연결한 경우에만 일정 정보(제목, 날짜, 장소, 알림 등)를 보냅니다. 자세한 항목은 [개인정보처리방침](https://gongmun.rason.life/privacy/)에 있습니다. |
 | 업데이트 확인 | 이 저장소의 `latest.json`을 읽습니다. 문서나 사용자 정보는 보내지 않습니다. |
 
 PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니다. 백신과 Windows를 최신 상태로 유지하세요.
@@ -184,9 +160,9 @@ PC가 악성코드에 감염되면 저장한 암호가 유출될 수 있습니�
 | 작업표시줄에 아이콘이 없음 | `설치.bat`을 다시 실행합니다. 백신이 차단했다면 정보 담당자와 상의하세요. |
 | 기안 창에 패널이 없음 | 기안 창을 다시 엽니다. 계속되면 아이콘 메뉴의 **문제 해결 → 연결 상태 확인**을 누릅니다. |
 | 프로그램 삭제 | 아이콘 메뉴의 **문제 해결 → 프로그램 삭제**, 또는 받은 폴더의 `제거.bat` |
-| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-helper/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.5.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
+| 이전 버전이 남아 있음 | [완전삭제 도구(zip)](https://github.com/ZZombie04/gongmun-ieum/raw/main/%EA%B3%B5%EB%AC%B8%EB%8F%84%EC%9A%B0%EB%AF%B8_%EC%99%84%EC%A0%84%EC%82%AD%EC%A0%9C_v2.0.5.zip)를 받아 압축을 풀고 `완전삭제.bat` 실행 |
 
-다른 증상은 [사용설명서](사용설명서.pdf) 15장에 있습니다. 해결되지 않으면 [Issues](https://github.com/ZZombie04/gongmun-helper/issues)에 남겨 주세요. 누구나 볼 수 있으므로 공문 내용과 개인정보는 적지 마세요.
+다른 증상은 [사용설명서](사용설명서.pdf) 15장에 있습니다. 해결되지 않으면 [Issues](https://github.com/ZZombie04/gongmun-ieum/issues)에 남겨 주세요. 누구나 볼 수 있으므로 공문 내용과 개인정보는 적지 마세요.
 
 ## 배포 파일
 
@@ -202,6 +178,6 @@ SHA-256  49f535f16a3ee958f95553bd09de058cc3d98b6d9c9b6674e94b91e2b2fb3b84
 
 ## 저작권
 
-Copyright © 2026 강주원(평택교육지원청 장학사). All rights reserved. · [joo.is/ai리치쌤](https://joo.is/ai리치쌤)
+Copyright © 2026 리치쌤. All rights reserved. · [joo.is/ai리치쌤](https://joo.is/ai리치쌤)
 
 프로그램과 포함된 코드, 규칙, 자료의 권리는 제작자에게 있습니다. 무단 복제, 재배포, 역분석, 개작을 금하며, 자동화 도구나 인공지능을 이용한 복제와 재생성도 금합니다.
