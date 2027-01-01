@@ -8,7 +8,7 @@
 </p>
 <p align="center">
   <a href="https://gongmun.rason.life/">홈페이지</a> ·
-  <a href="#소개-영상">소개 영상</a> ·
+  <a href="https://gongmun.rason.life/guide/">사용설명 영상</a> ·
   <a href="#설치">설치</a> ·
   <a href="#기능">기능</a> ·
   <a href="#동작-방식">동작 방식</a> ·
@@ -27,9 +27,9 @@
 
 <p align="center"><a href="https://gongmun.rason.life/"><img src="https://gongmun.rason.life/film/poster.jpg" width="860" alt="공문이음 소개 영상"></a></p>
 
-<p align="center"><a href="https://gongmun.rason.life/"><b>홈페이지</b></a> · <a href="https://gongmun.rason.life/film/gongmun-ieum.mp4">소개 영상(mp4)</a> · <a href="https://gongmun.rason.life/privacy/">개인정보처리방침</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
+<p align="center"><a href="https://gongmun.rason.life/"><b>홈페이지</b></a> · <a href="https://gongmun.rason.life/guide/"><b>사용설명 영상</b></a> · <a href="https://gongmun.rason.life/film/gongmun-ieum.mp4">소개 영상(mp4)</a> · <a href="https://gongmun.rason.life/privacy/">개인정보처리방침</a> · <a href="사용설명서.pdf">사용설명서 PDF</a></p>
 
-홈페이지와 영상의 화면은 다음 버전인 2.1.0입니다. 지금 내려받는 버전은 2.0.5이며 프로그램 안에서는 이전 이름인 ‘공문 도우미’로 표시됩니다.
+홈페이지와 영상, 사용설명의 화면은 다음 버전인 2.1.0입니다. 지금 내려받는 버전은 2.0.5이며 프로그램 안에서는 이전 이름인 ‘공문 도우미’로 표시됩니다.
 
 ## 설치
 
