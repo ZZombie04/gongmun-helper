@@ -3,53 +3,123 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>공문 도우미 사용설명</title>
-<meta name="description" content="K-에듀파인 공문 작성과 PC 문서 업무를 돕는 공문 도우미의 사용법을 화면과 음성으로 설명합니다.">
-<meta property="og:title" content="공문 도우미 사용설명">
-<meta property="og:description" content="설치부터 공문 쓰기, 제출기한, 자료 취합까지 33분 동안 하나씩 보여 드립니다.">
-<meta property="og:image" content="https://zzombie04.github.io/gongmun-helper/poster.jpg">
-<meta name="theme-color" content="#0c1833">
+<title>공문이음 - 공문 업무 프로그램</title>
+<meta name="description" content="공문 작성과 점검, 제출기한, 문서 검색, 인수인계를 PC에서 처리하는 Windows 프로그램입니다.">
+<meta name="theme-color" content="#e7eefa">
+<meta property="og:type" content="website">
+<meta property="og:title" content="공문이음">
+<meta property="og:description" content="접수한 공문이 일정과 문서로 이어집니다.">
+<meta property="og:image" content="https://gongmun.rason.life/og.jpg">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="page.css?v=796c36f3">
+<link rel="preload" href="f/t8.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/p4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?b2bb0314">
 </head>
-<body>
-<header class="hd"><a class="lg" href="#top"><img src="icon.png" alt="" width="28" height="28">공문 도우미 <span>사용설명</span></a><nav><a href="#list">차례</a><a href="https://github.com/ZZombie04/gongmun-helper/raw/main/사용설명서.pdf">설명서 PDF</a><a class="dl" href="https://github.com/ZZombie04/gongmun-helper#설치">설치하기</a></nav></header>
-<main id="top">
-<section class="th" aria-label="사용설명 영상">
-  <div class="fr" id="fr">
-    <div class="stage" id="stage"><div class="film" id="film"></div></div>
-    <img class="po" id="po" src="poster.jpg" alt="공문 도우미 사용설명">
-    <button class="big" id="big" type="button" aria-label="재생"><svg viewBox="0 0 64 64"><path d="M22 14l28 18-28 18z"/></svg></button>
-    <button class="son" id="son" type="button" hidden><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11" class="l"/></svg>소리 켜고 처음부터 보기</button>
-    <div class="ld" id="ld" hidden>불러오는 중</div>
-    <div class="ct" id="ct">
-      <div class="bar" id="bar" role="slider" tabindex="0" aria-label="재생 위치" aria-valuemin="0"><div class="sg" id="sg"></div><div class="tip" id="tip"></div></div>
-      <div class="bt">
-        <button id="pl" type="button" aria-label="재생"><svg viewBox="0 0 24 24"><path class="p" d="M8 5l11 7-11 7z"/><path class="s" d="M7 5h3.600v14H7zM13.400 5H17v14h-3.600z"/></svg></button>
-        <button id="pv" type="button" aria-label="이전 장"><svg viewBox="0 0 24 24"><path d="M6 6h2.400v12H6zM19 6v12l-9.500-6z"/></svg></button>
-        <button id="nx" type="button" aria-label="다음 장"><svg viewBox="0 0 24 24"><path d="M15.600 6H18v12h-2.400zM5 6l9.500 6L5 18z"/></svg></button>
-        <button id="mu" type="button" aria-label="소리 끄기"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="l on" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/><path class="l off" d="M15.500 9.500l5 5M20.500 9.500l-5 5"/></svg></button>
-        <span class="tm"><b id="t0">0:00</b> / <span id="t1">0:00</span></span>
-        <span class="nw" id="nw"></span>
-        <button class="tx" id="sp" type="button" aria-label="재생 속도">1배속</button>
-        <button class="tx" id="cc" type="button" aria-pressed="true">자막</button>
-        <button id="fs" type="button" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path class="l" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
-      </div>
-    </div>
-  </div>
+<body data-mood="sky">
+<a class="skip" href="#main">본문으로 이동</a>
+<canvas id="world" aria-hidden="true"></canvas><div id="crew" aria-hidden="true"></div>
+<header class="top"><a class="logo" href="./"><img src="icon.png" alt="" width="30" height="30">공문이음</a>
+<nav aria-label="주요 메뉴"><a href="#index">기능</a><a href="#google">캘린더 연동</a><a href="#privacy">보안</a></nav>
+<a class="btn small" href="#download">다운로드</a></header>
+
+<main id="main">
+<section id="hero" class="hero" data-scene="island" data-mood="sky" data-pos=".715,.6,.0097" data-mpos=".5,.845,.0146" data-crew="4">
+ <div class="wrap"><p class="eye">Windows app for official documents</p>
+ <h1>접수한 공문이<br>일정과 문서로<br>이어집니다</h1>
+ <p class="lead">공문이음은 학교와 교육청의 공문 업무를 돕는 Windows 프로그램입니다. 공문 작성과 점검, 제출기한, 문서 검색, 인수인계를 PC에서 처리합니다.</p>
+ <div class="acts"><a class="btn" data-get href="#download">다운로드</a><button class="btn ghost" type="button" data-film><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.6v10.8L13.2 8z" fill="currentColor"/></svg>소개 영상</button></div>
+ <p class="meta"><span data-ver>최신 버전</span><span>Windows 10 이상</span><span>관리자 권한 불필요</span><span>무료</span></p></div>
 </section>
-<section class="ls" id="list">
-  <div class="lh"><h1>기능별로 보기</h1><label class="se"><svg viewBox="0 0 24 24"><path class="l" d="M10.500 17a6.500 6.500 0 1 1 0-13 6.500 6.500 0 0 1 0 13zM15.500 15.500L20 20"/></svg><input id="q" type="search" placeholder="수신자, 제출기한, 취합…" autocomplete="off" aria-label="기능 찾기"></label></div>
-  <ol id="chs"></ol>
-  <p class="no" id="no" hidden>찾는 말이 없습니다.</p>
+
+<section id="flow" class="flow" data-scene="desk" data-mood="desk" data-pos=".185,.83,.0047" data-mpos=".5,1.4,.01">
+ <div class="pin"><div class="wrap two">
+  <div class="steps"><p class="eye">Workflow <i class="since">2.1.0</i></p><h2>접수부터 기안까지<br>한 흐름으로</h2>
+   <ol><li><b>접수</b><p>새 공문의 보낸 곳과 제목을 알리고, 낼 곳과 기한을 나누어 정리합니다.</p></li>
+   <li><b>기한</b><p>공문에서 제출기한과 행사 날짜를 찾습니다. 캘린더에 넣을 일정은 사용자가 고릅니다.</p></li>
+   <li><b>작성</b><p>기안문과 붙임을 함께 작성합니다. 학교 발송 공문과 도교육청 제출 공문은 따로 만듭니다.</p></li>
+   <li><b>확인</b><p>확인할 사항을 표시하고 기안 창에 넣습니다. 결재올림과 발송은 사용자가 직접 합니다.</p></li></ol></div>
+  <figure class="win" id="cam"><div class="cap"><img src="icon.png" alt="" width="16" height="16">공문이음<i></i><i></i><i></i></div><div class="view">
+   <div class="sheet" data-k="draft"><img data-src="s/draft.webp" alt="접수 공문을 받아 학교 발송 공문과 도교육청 제출 공문으로 나눈 화면"><u style="left:17.7%;top:10%;width:31%;height:8.2%" data-on="0"></u><u style="left:17.7%;top:68.6%;width:31%;height:20%" data-on="4"></u><u style="left:85.6%;top:1.6%;width:8.9%;height:4.8%" data-on="5"></u></div>
+   <div class="sheet" data-k="due"><img data-src="s/due.webp" alt="이번 달 제출기한과 행사를 보여 주는 업무 캘린더"><u style="left:32.6%;top:46%;width:7.6%;height:10.6%" data-on="1"></u></div>
+   <div class="sheet" data-k="doc"><img data-src="s/doc.webp" alt="작성한 기안문"></div>
+   <div class="sheet" data-k="plan"><img data-src="s/doc-plan.webp" alt="붙임으로 작성한 운영 계획"></div></div></figure>
+ </div></div>
 </section>
-<section class="gt">
-  <div><h2>설치</h2><p>Windows 키+R을 누르고 아래 명령을 붙여넣어 실행합니다. 관리자 권한은 필요 없습니다.</p><div class="cmd"><code id="cmd">powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/ZZombie04/gongmun-helper/main/install-online.ps1 | iex"</code><button type="button" id="cp">복사</button></div><p class="sm"><a href="https://github.com/ZZombie04/gongmun-helper#설치">파일로 설치하는 방법</a></p></div>
-  <div><h2>더 볼 것</h2><ul><li><a href="https://github.com/ZZombie04/gongmun-helper/raw/main/사용설명서.pdf">사용설명서 PDF(69쪽)</a></li><li>동영상(mp4) <a href="gongmun-helper-guide-1.mp4">1부 설치~제출기한</a>, <a href="gongmun-helper-guide-2.mp4">2부 문서 검색~보안</a></li><li><a href="https://github.com/ZZombie04/gongmun-helper">GitHub 저장소</a></li></ul></div>
+
+<section id="calendar" class="cal" data-scene="blossom" data-mood="blossom" data-pos=".79,.36,.0066" data-mpos=".5,.3,.0125">
+ <div class="wrap"><div class="head"><p class="eye">Calendar <i class="since">2.1.0</i></p><h2>이번 달 기한과<br>작년에 한 업무를<br>함께 봅니다</h2>
+ <p class="lead">캘린더를 바탕화면에 띄우고, 지난해 같은 날 한 업무를 점으로 표시합니다. 일정은 구글, 아이클라우드, 네이버 캘린더로 보낼 수 있습니다.</p></div>
+ <div class="walls"><img class="w1" data-src="s/wall.webp" alt="바탕화면에 띄운 월간 캘린더" width="1863" height="1183"><img class="w2" data-src="s/wall-list.webp" alt="다가오는 일정만 보여 주는 좁은 캘린더" width="623" height="1183">
+ <dl><div><dt>보기 4가지</dt><dd>월간과 목록, 월간, 주간, 목록</dd></div><div><dt>항상 위</dt><dd>압정을 누르면 다른 창 위에 고정</dd></div><div><dt>이번 달 완료</dt><dd>일정을 마칠 때마다 섬이 자람</dd></div></dl></div></div>
+</section>
+
+<section id="handover" class="hand" data-scene="school" data-mood="field" data-pos=".24,.6,.0074" data-mpos=".5,.26,.0125">
+ <div class="wrap right"><div class="col"><p class="eye">Handover <i class="since">2.1.0</i></p><h2>담당자가 바뀌어도<br>자료는 이어집니다</h2>
+ <p class="lead">업무포털의 공문이나 PC 폴더를 고르면 연도, 날짜, 업무별로 정리하고 파일 이름을 맞춥니다. 시기별 할 일과 처리 순서를 담은 업무 매뉴얼은 한글 문서로 만듭니다.</p>
+ <div class="tree" aria-label="정리 전과 정리 후의 파일 이름"><div class="was"><span>스캔0012.pdf</span><span>최종_진짜최종(2).hwp</span><span>새 폴더 (3)</span><span>계획서 수정본.hwpx</span><span>명단.xlsx</span></div>
+ <div class="now"><b>2026</b><b class="d1">학생 체육한마당</b><span>2026-03-09 운영 계획.hwpx</span><span>2026-04-02 참가 학교 명단.xlsx</span><b class="d1">교직원 연수</b><span>2026-05-11 연수 대상자 추천.pdf</span><span>2026-06-18 연수 결과 보고.hwp</span></div></div>
+ <ul class="facts"><li>원래 폴더는 그대로 두거나 휴지통으로 옮깁니다. 사용자가 고릅니다.</li><li>개인정보를 가리거나 지운 자료로 넘길 수 있습니다.</li><li>USB로 옮겨 받은 자료에서 묻고 답합니다.</li></ul></div></div>
+</section>
+
+<section id="assistant" class="pets" data-scene="lavender" data-mood="lavender" data-pos=".76,.42,.0068" data-mpos=".5,.27,.0125">
+ <div class="wrap"><div class="head"><p class="eye">Assistant <i class="since">2.1.0</i></p><h2>말하거나 적으면<br>실행합니다</h2>
+ <p class="lead">화면 위 캐릭터에게 할 일을 말하거나 적습니다. 음성은 PC 안에서 인식하고 저장하지 않습니다.</p></div>
+ <div class="say" role="status"><p class="q"></p><p class="a"></p></div>
+ <div class="row" role="group" aria-label="캐릭터 고르기"></div></div>
+</section>
+
+<section id="index" class="index" data-scene="" data-mood="plain" data-pos=".5,1.5,.006">
+ <div class="wrap"><p class="eye">Index</p><h2>기능 목록</h2>
+ <div class="groups">
+ <section><h3>공문 작성</h3><ul><li>간편 작성<span>일시, 장소, 대상을 적어 초안 작성</span></li><li>공문 점검<span>맞춤법, 날짜와 요일, 금액, 붙임 표기</span></li><li>공문 정돈<span>글꼴, 크기, 줄 간격 통일</span></li><li>수신자 지정<span>학교 이름을 붙여넣어 한꺼번에 추가</span></li><li>공문 검색<span>기안·접수 문서의 본문과 첨부 확인</span></li><li>AI 문서 <i class="since">2.1.0</i><span>기안문과 붙임을 한글 문서로 작성</span></li></ul></section>
+ <section><h3>일정</h3><ul><li>업무 캘린더<span>제출기한, 출장, 행사 관리와 알림</span></li><li>공문에서 일정 찾기<span>학교 제출일과 교육지원청 제출일 구분</span></li><li>바탕화면 캘린더 <i class="since">2.1.0</i><span>늘 보이는 월간, 주간, 목록</span></li><li>캘린더 연동<span>구글, 아이클라우드, 네이버</span></li><li>새 공문 알림 <i class="since">2.1.0</i><span>접수한 공문의 보낸 곳과 제목</span></li></ul></section>
+ <section><h3>문서</h3><ul><li>문서 검색<span>한글, 워드, 엑셀, PDF의 이름과 내용</span></li><li>문서 일괄 작성<span>명단으로 여러 부 작성</span></li><li>사진대지<span>사진을 골라 표로 정리</span></li><li>개인정보 가리기<span>주민등록번호, 전화번호 등</span></li><li>문서 비교<span>두 문서의 바뀐 곳 표시</span></li></ul></section>
+ <section><h3>파일</h3><ul><li>파일 변환<span>한글, 오피스, PDF, 이미지, 동영상</span></li><li>용량 줄이기<span>한글, PDF, 이미지</span></li><li>PDF 편집<span>합치기, 나누기, 순서 바꾸기</span></li><li>압축<span>압축과 압축 풀기</span></li><li>이름 일괄 변경<span>번호, 날짜, 낱말 바꾸기</span></li></ul></section>
+ <section><h3>취합과 계산</h3><ul><li>자료 취합<span>미제출, 중복 제출, 빈칸 표시</span></li><li>명단 대조<span>두 명단의 다른 사람 찾기</span></li><li>날짜 계산<span>근무일, 공휴일 반영</span></li><li>강사료와 산출내역<span>원천징수액과 실수령액</span></li><li>생활기록부 점검<span>기재요령에 맞지 않는 표현</span></li></ul></section>
+ <section><h3>인수인계와 보관 <i class="since">2.1.0</i></h3><ul><li>인수인계 만들기<span>업무포털 공문이나 폴더에서</span></li><li>업무 매뉴얼<span>시기, 처리 순서, 점검할 것</span></li><li>업무 도우미<span>내 자료와 법령에서 답 찾기</span></li><li>GOE 메신저 보관<span>쪽지, 대화, 파일 검색</span></li></ul></section>
+ </div></div>
+</section>
+
+<section id="themes" class="themes" data-scene="mountain" data-mood="snow" data-pos=".8,.56,.0068" data-mpos=".5,1.5,.01">
+ <div class="wrap"><p class="eye">Themes</p><h2>화면 테마 11가지</h2>
+ <div class="chips" role="group" aria-label="테마 고르기"></div>
+ <figure class="win" id="look"><div class="cap"><img src="icon.png" alt="" width="16" height="16">공문이음<i></i><i></i><i></i></div><div class="view"></div></figure></div>
+</section>
+
+<section id="google" class="google" data-scene="" data-mood="sky" data-pos=".5,1.5,.006">
+ <div class="wrap"><p class="eye">Google Calendar</p><h2>구글 캘린더 연동에<br>사용하는 권한</h2>
+ <p class="lead">연동 방식을 고르면 그 방식에 필요한 권한만 요청합니다. 연동하지 않아도 다른 기능은 모두 사용할 수 있습니다.</p>
+ <table><thead><tr><th scope="col">연동 방식</th><th scope="col">요청하는 권한</th><th scope="col">사용하는 곳</th></tr></thead>
+ <tbody><tr><th scope="row">업무용</th><td data-h="요청하는 권한">공문이음이 만든 캘린더와 그 안의 일정 관리<code>calendar.app.created</code></td><td data-h="사용하는 곳">‘공문 제출기한’ 캘린더를 새로 만들고 제출기한과 행사를 넣습니다. 사용자의 다른 캘린더와 일정은 볼 수 없습니다.</td></tr>
+ <tr><th scope="row" rowspan="2">양방향</th><td data-h="요청하는 권한">일정 보기와 수정<code>calendar.events</code></td><td data-h="사용하는 곳">구글 캘린더의 일정을 업무 캘린더에 함께 표시하고, 공문이음에서 추가하거나 고치거나 지운 일정을 구글 캘린더에 반영합니다.</td></tr>
+ <tr><td data-h="요청하는 권한">캘린더 목록 보기<code>calendar.calendarlist.readonly</code></td><td data-h="사용하는 곳">표시할 캘린더를 고르는 목록에 사용합니다.</td></tr></tbody></table>
+ <ul class="facts cols"><li>구글에서 받은 일정은 사용자의 PC에만 암호화해 저장합니다.</li><li>개발자에게 전달되지 않으며 광고와 AI 학습에 사용하지 않습니다. AI 비서에는 사용자가 동의한 경우에만 보냅니다.</li><li>연동을 해제하면 저장한 일정과 로그인 정보를 지웁니다.</li></ul>
+ <p class="more"><a href="privacy/">개인정보처리방침</a><a href="en/">English</a></p></div>
+</section>
+
+<section id="privacy" class="safe" data-scene="night" data-mood="night" data-pos=".755,.56,.0078" data-mpos=".5,.24,.0125">
+ <div class="wrap"><div class="col"><p class="eye">Privacy</p><h2>공문은 PC 안에서<br>처리합니다</h2>
+ <dl><div><dt>개발자 서버 없음</dt><dd>일정과 설정, 검색 목록은 사용자의 PC에만 저장합니다.</dd></div>
+ <div><dt>AI는 켠 경우에만</dt><dd>처음에는 꺼져 있습니다. 연결하면 개인정보를 가린 뒤 사용자가 고른 AI 서비스로 보냅니다. 연동한 캘린더의 일정은 따로 동의를 받습니다.</dd></div>
+ <div><dt>서명을 확인한 업데이트</dt><dd>제작자의 전자서명과 SHA-256 값이 맞는 설치 파일만 설치합니다.</dd></div>
+ <div><dt>결재는 사용자가 직접</dt><dd>결재올림, 결재, 접수, 발송은 자동으로 하지 않습니다.</dd></div></dl></div></div>
+</section>
+
+<section id="download" class="down" data-scene="island" data-mood="sky" data-pos=".745,.57,.0082" data-mpos=".5,.22,.0125" data-crew="7">
+ <div class="wrap"><div class="col"><p class="eye">Download</p><h2>공문이음 <span data-num></span></h2>
+ <div class="acts"><a class="btn" data-zip href="https://github.com/ZZombie04/gongmun-ieum/releases/latest">설치 파일 받기</a><a class="btn ghost" data-repo href="https://github.com/ZZombie04/gongmun-ieum">GitHub</a></div>
+ <p class="meta"><span data-ver></span><span>Windows 10 이상</span><span data-size></span></p>
+ <p class="next">이 페이지의 화면은 2.1.0입니다. ‘예정’ 표시가 있는 기능은 2.1.0에서 제공합니다.</p>
+ <ol class="how"><li>받은 zip 파일의 <b>속성</b>에서 <b>차단 해제</b>를 선택하고 확인을 누릅니다. 항목이 없으면 건너뜁니다.</li><li>압축을 풀고 <b>설치.bat</b>을 실행합니다. 관리자 권한으로 실행하지 않습니다.</li><li>열려 있던 기안 창은 닫았다가 다시 엽니다.</li></ol>
+ <details><summary>명령으로 설치</summary><p><kbd>Win</kbd> + <kbd>R</kbd>을 누르고 아래 명령을 붙여넣습니다.</p><div class="cmd"><code>powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol='Tls12'; irm https://raw.githubusercontent.com/ZZombie04/gongmun-ieum/main/install-online.ps1 | iex"</code><button type="button" class="btn ghost small" data-copy>복사</button></div></details>
+ <details><summary>파일 확인값(SHA-256)</summary><div class="cmd"><code data-sha></code><button type="button" class="btn ghost small" data-copy>복사</button></div></details></div></div>
 </section>
 </main>
-<footer><p>화면은 설명을 위해 다시 그린 것이며 업무포털과 K-에듀파인에 접속하지 않습니다. 학교, 사람, 전화번호, 공문 내용은 모두 예시입니다.</p><p>제작 · 평택교육지원청 장학사 강주원 &nbsp; 글꼴 Pretendard, Paperlogy(SIL OFL 1.1)</p></footer>
-<script src="film.js?v=796c36f3" defer></script>
-<script src="player.js?v=796c36f3" defer></script>
-</body>
-</html>
+
+<footer><div class="wrap"><div><a class="logo" href="./"><img src="icon.png" alt="" width="26" height="26">공문이음</a><a class="maker" href="https://joo.is/AI리치쌤"><img src="richssem.webp" alt="" width="40" height="40"><span><b>리치쌤</b>joo.is/AI리치쌤</span></a></div>
+<nav aria-label="안내"><a href="privacy/">개인정보처리방침</a><a href="terms/">이용 안내</a><a data-issues href="https://github.com/ZZombie04/gongmun-ieum/issues">문의</a><a href="en/" lang="en">English</a></nav>
+<p class="fine">화면의 기관, 사람, 전화번호, 공문 내용은 모두 예시입니다. 공문이음은 K-에듀파인, 업무포털, Google Calendar를 운영하는 기관이나 회사가 만든 프로그램이 아닙니다.</p></div></footer>
+
+<dialog id="film"><button type="button" class="x" aria-label="닫기"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><video controls playsinline preload="none" poster="film/poster.jpg"></video></dialog>
+<script src="world.js?b2bb0314"></script><script src="main.js?b2bb0314"></script>
+</body></html>
